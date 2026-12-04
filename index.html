@@ -887,7 +887,15 @@ body{background:var(--ref-cream);color:#353d35;line-height:1.6}.section{padding:
 #duvidas-na-pratica .section-flow{gap:20px}
 .simulated-chats-carousel{display:grid;gap:8px;min-width:0;width:100%;max-width:1040px;margin-inline:auto}
 .simulated-chats-stage{position:relative;min-width:0}
-.simulated-chats-carousel.has-navigation .simulated-chats-rail{display:grid;grid-template-columns:repeat(var(--visible-chats),minmax(0,1fr));gap:16px;overflow:visible;padding:0;touch-action:pan-y pinch-zoom}
+.simulated-chats-carousel.has-navigation .simulated-chats-rail{--visible-chats:1;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:none;scroll-behavior:auto;scrollbar-width:none;padding:0;touch-action:pan-x pan-y pinch-zoom}
+.simulated-chats-carousel.has-navigation .simulated-chats-rail::-webkit-scrollbar{display:none}
+.simulated-chats-carousel.has-navigation .simulated-chat-card{flex:0 0 calc((100% - (var(--visible-chats) - 1) * 16px)/var(--visible-chats))}
+@media(min-width:700px){.simulated-chats-carousel.has-navigation .simulated-chats-rail{--visible-chats:2}}
+@media(min-width:1024px){.simulated-chats-carousel.has-navigation .simulated-chats-rail{--visible-chats:3}}
+.simulated-chats-controls{display:flex;justify-content:center;align-items:center}
+.simulated-chats-toggle{display:grid;place-items:center;width:44px;height:44px;padding:0;background:#fff;color:var(--ink);border:1px solid #c9d3c7;border-radius:9px;font:600 16px/1 system-ui;cursor:pointer}
+.simulated-chats-toggle[hidden]{display:none}
+.simulated-chats-toggle:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .simulated-chats-arrow{position:absolute;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:44px;height:44px;padding:0;background:#fff;color:var(--ink);border:1px solid #c9d3c7;border-radius:10px;box-shadow:0 3px 12px #18281c24;font:600 20px/1 system-ui;cursor:pointer}
 .simulated-chats-prev{left:6px}
 .simulated-chats-next{right:6px}
@@ -996,7 +1004,10 @@ body{background:var(--ref-cream);color:#353d35;line-height:1.6}.section{padding:
 <button type="button" class="simulated-chats-arrow simulated-chats-prev" hidden aria-label="Conversa anterior"><span aria-hidden="true">←</span></button>
 <button type="button" class="simulated-chats-arrow simulated-chats-next" hidden aria-label="Próxima conversa"><span aria-hidden="true">→</span></button>
 </div>
+<div class="simulated-chats-controls">
 <div class="simulated-chats-pagination" role="group" aria-label="Escolher conversa" hidden></div>
+<button type="button" class="simulated-chats-toggle" hidden aria-label="Pausar carrossel" title="Pausar carrossel"><span aria-hidden="true">Ⅱ</span></button>
+</div>
 <p class="simulated-chats-status" role="status"></p>
 </div>
 </div>
@@ -1316,74 +1327,155 @@ body{background:var(--ref-cream);color:#353d35;line-height:1.6}.section{padding:
   if (!section || !dialog) return;
 
   const carousel = section.querySelector('.simulated-chats-carousel');
+  const stage = carousel.querySelector('.simulated-chats-stage');
   const rail = carousel.querySelector('.simulated-chats-rail');
   const previous = carousel.querySelector('.simulated-chats-prev');
   const next = carousel.querySelector('.simulated-chats-next');
   const pagination = carousel.querySelector('.simulated-chats-pagination');
+  const toggle = carousel.querySelector('.simulated-chats-toggle');
   const status = carousel.querySelector('.simulated-chats-status');
   const largeImage = dialog.querySelector('img');
   const title = dialog.querySelector('h2');
   const cards = [...rail.children];
-  const tablet = matchMedia('(min-width: 700px)');
-  const desktop = matchMedia('(min-width: 1024px)');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const originalImages = cards.map(card => card.querySelector('img'));
+
   let current = 0;
   let opener = null;
-  let touchStart = null;
+  let distance = 0;
+  let step = 0;
+  let position = 0;
+  let lastScroll = 0;
+  let ready = false;
+  let hovering = false;
+  let pointerDown = false;
+  let userPaused = false;
+  let resumeAt = 0;
+  let frame = 0;
+  let lastTime = 0;
 
+  const mod = (number, divisor) => ((number % divisor) + divisor) % divisor;
   const dots = cards.map((_, index) => {
     const dot = document.createElement('button');
     dot.type = 'button';
     dot.setAttribute('aria-label', 'Conversa ' + (index + 1) + ' de ' + cards.length);
-    dot.addEventListener('click', () => show(index, true));
+    dot.addEventListener('click', () => show(index));
     return dot;
   });
+  dots[0].setAttribute('aria-current', 'true');
 
-  function show(index, announce = false) {
-    current = (index + cards.length) % cards.length;
-    const count = Math.min(cards.length, desktop.matches ? 3 : tablet.matches ? 2 : 1);
-    const active = document.activeElement;
-    const restoreFocus = active !== rail && rail.contains(active);
-    const visible = Array.from({length: count}, (_, offset) => cards[(current + offset) % cards.length]);
-    rail.style.setProperty('--visible-chats', count);
-    rail.replaceChildren(...visible);
-    if (restoreFocus) (rail.contains(active) ? active : rail).focus({preventScroll:true});
-
-    dots.forEach((dot, position) => {
-      if (position === current) dot.setAttribute('aria-current', 'true');
-      else dot.removeAttribute('aria-current');
-    });
-    if (announce) status.textContent = dots[current].getAttribute('aria-label');
+  function copy(card) {
+    const duplicate = card.cloneNode(true);
+    duplicate.dataset.carouselCopy = '';
+    duplicate.setAttribute('aria-hidden', 'true');
+    duplicate.querySelector('button').tabIndex = -1;
+    duplicate.querySelector('img').draggable = false;
+    return duplicate;
   }
 
-  previous.addEventListener('click', () => show(current - 1, true));
-  next.addEventListener('click', () => show(current + 1, true));
+  const before = cards.map(copy);
+  const after = cards.map(copy);
+  originalImages.forEach(image => { image.draggable = false; });
+  rail.prepend(...before);
+  rail.append(...after);
+
+  function select(index) {
+    if (current === index) return;
+    dots[current].removeAttribute('aria-current');
+    current = index;
+    dots[current].setAttribute('aria-current', 'true');
+  }
+
+  function move(offset) {
+    if (!distance) return;
+    position = distance + mod(offset - distance, distance);
+    rail.scrollLeft = position;
+    lastScroll = rail.scrollLeft;
+    select(mod(Math.round((position - distance) / step), cards.length));
+  }
+
+  function measure() {
+    const first = cards[0].offsetLeft;
+    const newDistance = first - before[0].offsetLeft;
+    const newStep = cards[1].offsetLeft - first;
+    if (newDistance <= 0 || newStep <= 0 || (distance === newDistance && step === newStep)) return;
+    distance = newDistance;
+    step = newStep;
+    const offset = cards[current].offsetLeft - first;
+    move(distance + offset);
+  }
+
+  function show(index) {
+    const target = mod(index, cards.length);
+    resumeAt = performance.now() + 1800;
+    move(distance + cards[target].offsetLeft - cards[0].offsetLeft);
+    status.textContent = dots[target].getAttribute('aria-label');
+  }
+
+  function advance(now) {
+    frame = requestAnimationFrame(advance);
+    const elapsed = Math.min(now - lastTime, 50);
+    lastTime = now;
+    const active = document.activeElement;
+    const keyboardFocus = rail.contains(active) && active.matches(':focus-visible');
+    if (!ready || !distance || motion.matches || userPaused || hovering || pointerDown ||
+        document.hidden || dialog.open || keyboardFocus || now < resumeAt) return;
+    move(position + elapsed * step / 6000);
+  }
+
+  const visibility = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting && !frame) {
+      lastTime = performance.now();
+      frame = requestAnimationFrame(advance);
+    } else if (!entry.isIntersecting && frame) {
+      cancelAnimationFrame(frame);
+      frame = 0;
+    }
+  });
+
+  previous.addEventListener('click', () => show(current - 1));
+  next.addEventListener('click', () => show(current + 1));
+  toggle.addEventListener('click', () => {
+    userPaused = !userPaused;
+    const label = userPaused ? 'Reproduzir carrossel' : 'Pausar carrossel';
+    toggle.setAttribute('aria-label', label);
+    toggle.title = label;
+    toggle.firstElementChild.textContent = userPaused ? '▶' : 'Ⅱ';
+  });
+  stage.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') hovering = true; });
+  stage.addEventListener('pointerleave', () => { hovering = false; });
+  rail.addEventListener('pointerdown', () => { pointerDown = true; });
+  function finishPointer() {
+    if (!pointerDown) return;
+    pointerDown = false;
+    resumeAt = performance.now() + 1000;
+  }
+  window.addEventListener('pointerup', finishPointer);
+  window.addEventListener('pointercancel', finishPointer);
+  rail.addEventListener('scroll', () => {
+    if (rail.scrollLeft === lastScroll) return;
+    resumeAt = performance.now() + 1000;
+    if (rail.scrollLeft < distance || rail.scrollLeft >= 2 * distance) {
+      move(rail.scrollLeft);
+    } else {
+      position = lastScroll = rail.scrollLeft;
+      select(mod(Math.round((position - distance) / step), cards.length));
+    }
+  }, {passive:true});
   rail.addEventListener('keydown', event => {
     if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     const targets = {ArrowLeft: current - 1, ArrowRight: current + 1, Home: 0, End: cards.length - 1};
     if (!Object.hasOwn(targets, event.key)) return;
     event.preventDefault();
-    show(targets[event.key], true);
+    show(targets[event.key]);
   });
-  rail.addEventListener('touchstart', event => {
-    touchStart = event.touches.length === 1 ? event.touches[0] : null;
-  }, {passive:true});
-  rail.addEventListener('touchcancel', () => { touchStart = null; }, {passive:true});
-  rail.addEventListener('touchend', event => {
-    if (!touchStart) return;
-    const end = [...event.changedTouches].find(touch => touch.identifier === touchStart.identifier);
-    const start = touchStart;
-    touchStart = null;
-    if (!end) return;
-    const dx = end.clientX - start.clientX;
-    const dy = end.clientY - start.clientY;
-    if (Math.abs(dx) <= 45 || Math.abs(dx) <= Math.abs(dy)) return;
-    show(current + (dx < 0 ? 1 : -1), true);
-  }, {passive:true});
-
+  rail.addEventListener('mousedown', event => {
+    if (event.target.closest('[data-carousel-copy] button')) event.preventDefault();
+  });
   rail.addEventListener('click', event => {
     const button = event.target.closest('.simulated-chat-open');
     if (!button) return;
-    opener = button;
+    opener = button.closest('[data-carousel-copy]') ? rail : button;
     const image = button.querySelector('img');
     largeImage.src = image.currentSrc || image.src;
     largeImage.alt = image.alt;
@@ -1391,6 +1483,7 @@ body{background:var(--ref-cream);color:#353d35;line-height:1.6}.section{padding:
     dialog.showModal();
     dialog.scrollTop = 0;
   });
+
   dialog.querySelector('button').addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => {
     largeImage.removeAttribute('src');
@@ -1403,11 +1496,18 @@ body{background:var(--ref-cream);color:#353d35;line-height:1.6}.section{padding:
         event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
   });
 
+  function updateMotion() {
+    toggle.hidden = motion.matches;
+  }
   pagination.append(...dots);
   carousel.classList.add('has-navigation');
   previous.hidden = next.hidden = pagination.hidden = false;
-  show(current);
-  [tablet, desktop].forEach(query => query.addEventListener('change', () => show(current)));
+  updateMotion();
+  motion.addEventListener('change', updateMotion);
+  measure();
+  new ResizeObserver(measure).observe(rail);
+  visibility.observe(rail);
+  Promise.allSettled(originalImages.map(image => image.decode())).then(() => { ready = true; });
 })();
 </script>
 </body></html>
