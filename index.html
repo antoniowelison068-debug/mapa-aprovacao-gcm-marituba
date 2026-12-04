@@ -991,8 +991,11 @@ body{background:var(--ref-cream);color:#353d35;line-height:1.6}.section{padding:
 @media(max-width:640px){
   #oferta.offer{padding-top:28px}
   #oferta .offer-reference-content{gap:18px}
-  #oferta .plans-comparison{gap:16px}
-  #oferta .plan-essential .offer-card-body{padding:16px}
+  #oferta .section-title h2{font-size:clamp(23px,6vw,27px)}
+  #oferta .section-title>p{font-size:14px;line-height:1.45}
+  #oferta .plans-comparison{gap:16px;width:100%;min-width:0}
+  #oferta .plans-comparison .plan-card{width:100%;min-width:0}
+  #oferta .plan-essential .offer-card-body{padding:14px 16px}
   #oferta .plan-essential .essential-cover-display,
   #oferta .plan-essential .offer-card-subtitle,
   #oferta .plan-essential .offer-checklist,
@@ -1000,7 +1003,8 @@ body{background:var(--ref-cream);color:#353d35;line-height:1.6}.section{padding:
   #oferta .plan-essential .offer-upgrade-strip,
   #oferta .plan-essential h3{display:none}
   #oferta .plan-essential .essential-mobile-summary{display:block;margin:0;color:#384233;font-size:14px;line-height:1.45}
-  #oferta .plan-essential .price{min-height:0;margin:12px 0 10px}
+  #oferta .plan-essential .price{flex-direction:row;align-items:baseline;gap:10px;min-height:0;margin:10px 0}
+  #oferta .plan-essential .price strong{font-size:34px;white-space:nowrap}
   #oferta .plan-essential .checkout-total-note{margin-top:8px}
 }
 </style>
