@@ -958,6 +958,35 @@ body{background:var(--ref-cream);color:#353d35;line-height:1.6}.section{padding:
 .audience-fit-card p{margin:0;color:var(--text);font-size:16px;line-height:1.45}
 @media(max-width:680px){.audience-fit .section-flow{gap:19px}.audience-fit-groups{gap:20px}.audience-fit-grid,.audience-fit-group--consider .audience-fit-grid{grid-template-columns:1fr;gap:9px}.audience-fit-card{padding:14px 15px;display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:11px;align-items:start}.audience-fit-icon{grid-row:1/3;width:28px;height:28px;margin:0;font-size:16px}.audience-fit-card h4{grid-column:2;margin:0 0 5px}.audience-fit-card p{grid-column:2}}
 </style>
+<style id="premium-collection-style">
+.premium-collection .collection-title{max-width:960px;margin:0 auto;text-align:center;font-size:clamp(1.8rem,4.1vw,3.3rem);line-height:1.06;letter-spacing:-.045em;font-weight:900;color:#17261e}
+.premium-collection .collection-title strong{color:#126144}
+.collection-panel{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);border:1px solid #d9dfd6;border-radius:24px;overflow:hidden;background:#fffefa}
+.collection-art{display:grid;gap:clamp(6px,1.2vw,14px);padding:clamp(12px,2vw,24px);background:radial-gradient(ellipse at 50% 45%,#245b4a,#164238 43%,#0d2d28 90%)}
+.collection-shelf{display:grid;align-items:center;justify-items:center;justify-content:center;gap:clamp(5px,1vw,13px)}
+.collection-books{grid-template-columns:repeat(5,minmax(0,100px))}
+.collection-pages{grid-template-columns:repeat(5,minmax(0,1fr));padding-block:4px}
+.collection-bonuses{grid-template-columns:repeat(4,minmax(0,82px));padding-top:12px;border-top:1px solid #dbe7cd41}
+.collection-shelf img{display:block;width:100%;height:auto;aspect-ratio:1/1.43;object-fit:contain;border-radius:3px;background:#fff;box-shadow:0 7px 13px #061f1a9e}
+.collection-shelf img:nth-child(5n+1){transform:rotate(-3deg)}
+.collection-shelf img:nth-child(5n+2){transform:rotate(2deg)}
+.collection-shelf img:nth-child(5n+4){transform:rotate(-2deg)}
+.collection-shelf img:nth-child(5n+5){transform:rotate(3deg)}
+.collection-bonuses img:nth-child(n){transform:none}
+.collection-copy{align-self:center;padding:clamp(22px,3.1vw,38px)}
+.collection-copy .collection-kicker{display:inline-block;margin:0 0 13px;padding:7px 12px;border-radius:999px;background:#eaf0df;color:#1a583b;font-size:.875rem;font-weight:800;letter-spacing:.045em}
+.collection-copy h3{margin:0 0 12px;color:#17261e;font-size:clamp(1.65rem,2.75vw,2.2rem);line-height:1.06;letter-spacing:-.037em;font-weight:900}
+.collection-copy p{margin:0;color:#46554b;font-size:clamp(1rem,1.5vw,1.19rem);line-height:1.36}
+.collection-copy ul{margin:19px 0 0;padding:0;list-style:none}
+.collection-copy li{position:relative;margin:0;padding:11px 0 11px 28px;border-top:1px solid #e5e9df;color:#38473c;font-size:clamp(.96rem,1.32vw,1.0625rem);line-height:1.32}
+.collection-copy li::before{content:"✓";position:absolute;top:10px;left:1px;color:#12734b;font-family:system-ui,sans-serif;font-weight:800}
+.collection-copy li strong{color:#182b20}
+@media(max-width:760px){
+  .collection-panel{grid-template-columns:minmax(0,1fr);border-radius:18px}
+  .collection-art{gap:10px}
+  .collection-copy{padding:24px 20px}
+}
+</style>
 </head>
 <body>
 <noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1385571756850482&amp;ev=PageView&amp;noscript=1"></noscript>
@@ -1023,7 +1052,53 @@ body{background:var(--ref-cream);color:#353d35;line-height:1.6}.section{padding:
 </div>
 
 </div>
-</section><section class="section usage-carousel" aria-labelledby="alunos-estudando-title"><div class="content content--1180 section-flow">
+</section>
+<section class="section premium-collection" id="colecao-premium" aria-labelledby="collection-title">
+<div class="content content--1180 section-flow">
+<h2 class="collection-title" id="collection-title">Revise o edital da GCM de Marituba <strong>em um só lugar</strong></h2>
+<div class="collection-panel">
+<div class="collection-art">
+<div class="collection-shelf collection-books">
+<img src="./assets/pagina/oferta-portugues.webp" alt="Capa de Língua Portuguesa" width="240" height="340" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/oferta-matematica.webp" alt="Capa de Matemática e Raciocínio Lógico" width="240" height="340" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/oferta-informatica.webp" alt="Capa de Informática" width="227" height="340" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/oferta-legislacao.webp" alt="Capa de Legislação" width="240" height="340" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/oferta-conhecimentos-especificos.webp" alt="Capa de Conhecimentos Específicos" width="240" height="340" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<div class="collection-shelf collection-pages">
+<img src="./assets/pagina/previa-01.webp" alt="Mapa de interpretação de texto" width="580" height="820" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/previa-04.webp" alt="Mapa de razão e proporção" width="580" height="820" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/previa-07.webp" alt="Mapa das versões do Windows" width="580" height="870" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/previa-10.webp" alt="Mapa dos princípios mínimos da Guarda" width="850" height="1202" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/previa-13.webp" alt="Mapa sobre direitos e proteção da pessoa idosa" width="391" height="562" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/previa-02.webp" alt="Mapa de sentido das palavras e figuras" width="580" height="820" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/previa-06.webp" alt="Mapa de porcentagem e juros compostos" width="580" height="820" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/previa-08.webp" alt="Mapa de arquivos, pastas e programas" width="580" height="870" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/previa-11.webp" alt="Mapa da competência geral da Guarda Municipal" width="580" height="820" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/previa-14.webp" alt="Mapa sobre pessoa com deficiência e acessibilidade" width="394" height="559" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+<div class="collection-shelf collection-bonuses">
+<img src="./assets/pagina/oferta-bonus-1.webp" alt="Capa do simulado de 50 questões" width="240" height="360" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/oferta-bonus-2.webp" alt="Capa das 500 questões comentadas" width="240" height="360" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/oferta-bonus-3.webp" alt="Capa do roteiro de revisão e agenda semanal" width="240" height="360" loading="lazy" decoding="async" fetchpriority="low">
+<img src="./assets/pagina/oferta-bonus-4.webp" alt="Capa das 80 Fichas Visuais GCM" width="240" height="340" loading="lazy" decoding="async" fetchpriority="low">
+</div>
+</div>
+<div class="collection-copy">
+<p class="collection-kicker">PACOTE PREMIUM</p>
+<h3>5 cadernos completos + 4 bônus</h3>
+<p>Abra o tema do dia, revise os pontos principais e pratique com questões.</p>
+<ul>
+<li><strong>181 mapas visuais</strong> organizados em cinco matérias.</li>
+<li><strong>Legislação de Marituba</strong> da criação da Guarda ao plano de carreira.</li>
+<li><strong>4 bônus</strong> com simulado, questões comentadas, roteiro de revisão e Fichas Visuais GCM.</li>
+<li><strong>PDFs</strong> para estudar na tela ou imprimir em A4.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="section usage-carousel" aria-labelledby="alunos-estudando-title"><div class="content content--1180 section-flow">
 <header class="usage-heading"><p>O MATERIAL NA ROTINA DE ESTUDO</p><h2 id="alunos-estudando-title">Na tela ou no papel, a revisão acompanha você.</h2><span>Abra os mapas no celular, tablet ou computador. Se preferir, imprima os assuntos que quer manter por perto.</span></header>
 <div class="rail-stage usage-rail"><div class="rail rail--marquee" data-auto-rail="" role="region" aria-label="Diferentes formas de estudar com o Mapa da Aprovação"><figure class="usage-photo" data-selected-photo="02"><img src="./assets/pagina/uso-1.webp" alt="Cena ilustrativa editada com IA: estudante com o mapa de competência geral da Guarda sobre o colo." loading="lazy" decoding="async" width="720" height="960" fetchpriority="low"><figcaption>Legislação no papel</figcaption></figure><figure class="usage-photo" data-selected-photo="04"><img src="./assets/pagina/uso-2.webp" alt="Cena ilustrativa editada com IA: mapa sobre Windows aberto no celular em uma mesa de estudos." loading="lazy" decoding="async" width="585" height="1040" fetchpriority="low"><figcaption>Informática no celular</figcaption></figure><figure class="usage-photo" data-selected-photo="05"><img src="./assets/pagina/uso-3.webp" alt="Cena ilustrativa editada com IA: mapa de fatos e atos administrativos impresso sobre a mesa." loading="lazy" decoding="async" width="585" height="1040" fetchpriority="low"><figcaption>Atos administrativos na revisão</figcaption></figure><figure class="usage-photo" data-selected-photo="07"><img src="./assets/pagina/uso-4.webp" alt="Cena ilustrativa editada com IA: mapa de ortografia e porquês no notebook ao lado de anotações." loading="lazy" decoding="async" width="720" height="960" fetchpriority="low"><figcaption>Português no computador</figcaption></figure><figure class="usage-photo" data-selected-photo="08"><img src="./assets/pagina/uso-5.webp" alt="Cena ilustrativa editada com IA: apostila aberta em cooperação e ordenamento urbano com o tablet ao fundo." loading="lazy" decoding="async" width="720" height="945" fetchpriority="low"><figcaption>Mapa e explicação lado a lado</figcaption></figure></div></div>
 </div></section>
