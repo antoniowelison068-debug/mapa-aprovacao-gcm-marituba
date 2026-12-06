@@ -603,7 +603,15 @@
 .offer-delivery p:first-child { font-weight: 700; }
 
 #previas .gallery-rail .rail {
-  --edge-fade: linear-gradient(to right, transparent, #000 clamp(14px, 5%, 36px));
+  --edge-fade-width: clamp(14px, 5%, 36px);
+  --edge-fade: linear-gradient(to right,
+    transparent, #000 var(--edge-fade-width),
+    #000 calc(100% - var(--edge-fade-width)), transparent);
   -webkit-mask-image: var(--edge-fade);
   mask-image: var(--edge-fade);
+}
+
+#previas .gallery-card { flex-basis: 306px; }
+@media (max-width: 560px) {
+  #previas .gallery-card { flex-basis: 82vw; }
 }
