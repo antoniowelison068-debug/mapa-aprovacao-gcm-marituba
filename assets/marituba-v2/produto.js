@@ -130,11 +130,10 @@ Error generating stack: `+e.message+`
     const [source, label, alt] = item;
     const image = A.jsx('img', { src: usage ? source : ze[source], alt, width: usage ? 640 : 700, height: usage ? 800 : 990,
       loading: 'eager', decoding: 'async', draggable: false });
-    return A.jsxs('figure', { className: 'gallery-card' + (usage ? ' study-card' : ''), 'aria-hidden': copy || undefined,
-      children: [usage ? image : A.jsx('button', { className: 'preview-button', type: 'button', tabIndex: copy ? -1 : undefined,
+    return A.jsx('figure', { className: 'gallery-card' + (usage ? ' study-card' : ''), 'aria-hidden': copy || undefined,
+      children: usage ? image : A.jsx('button', { className: 'preview-button', type: 'button', tabIndex: copy ? -1 : undefined,
         'aria-label': 'Ampliar ' + label + ': ' + alt,
-        onClick: event => { if (!suppressClick.current || event.detail === 0) setPreview(item); }, children: image }),
-        !usage && A.jsx('figcaption', { children: label })] }, key);
+        onClick: event => { if (!suppressClick.current || event.detail === 0) setPreview(item); }, children: image }) }, key);
   }
 
   return A.jsxs(A.Fragment, { children: [
