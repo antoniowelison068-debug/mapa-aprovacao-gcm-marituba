@@ -628,3 +628,30 @@
   0%, 100% { scale: 1; }
   50% { scale: 1.025; }
 }
+
+#previas .gallery-rail { padding-bottom: 0; }
+#previas .gallery-rail .rail { padding-bottom: 8px; }
+.map-rail-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.map-rail-controls button {
+  display: grid;
+  place-items: center;
+  position: static;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  transform: none;
+}
+.map-rail-controls .rail-pause { min-width: 76px; font-size: .9375rem; font-weight: 700; }
+.map-rail-controls button:hover { background: transparent; color: #0f8841; }
+.map-rail-controls button:focus-visible { outline: 2px solid #0f8841; outline-offset: 1px; }

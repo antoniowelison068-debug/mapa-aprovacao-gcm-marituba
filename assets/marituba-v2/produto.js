@@ -136,10 +136,24 @@ Error generating stack: `+e.message+`
         onClick: event => { if (!suppressClick.current || event.detail === 0) setPreview(item); }, children: image }) }, key);
   }
 
+  function navigationButton(direction) {
+    const previous = direction < 0;
+    const label = previous ?
+      (usage ? 'Ver cena anterior' : 'Ver mapa anterior') :
+      (usage ? 'Ver próxima cena' : 'Ver próximo mapa');
+
+    return A.jsx('button', {
+      type: 'button',
+      className: usage ? 'rail-arrow rail-arrow--' + (previous ? 'left' : 'right') : 'map-rail-arrow',
+      onClick: () => move(direction),
+      'aria-label': label,
+      children: A.jsx(previous ? me : ge, {'aria-hidden': true})
+    });
+  }
+
   return A.jsxs(A.Fragment, { children: [
     A.jsxs('div', { className: 'rail-stage gallery-rail' + (usage ? ' study-rail' : ''), ref: stageRef, children: [
-      A.jsx('button', { type: 'button', className: 'rail-arrow rail-arrow--left', onClick: () => move(-1),
-        'aria-label': usage ? 'Ver cena anterior' : 'Ver mapa anterior', children: A.jsx(me, {}) }),
+      usage && navigationButton(-1),
       A.jsx('div', { className: 'rail rail--loop rail--seamless', ref: railRef, tabIndex: 0,
         'aria-label': usage ? 'Cenas de demonstração do material' : 'Páginas reais do material',
         onScrollEnd: event => { if (!drag.current) syncPosition(event.currentTarget); },
@@ -151,10 +165,12 @@ Error generating stack: `+e.message+`
           move(event.key === 'ArrowLeft' ? -1 : 1);
         },
         children: [0, 1, 2].flatMap(group => items.map((item, index) => card(item, group + '-' + index, group !== 1))) }),
-      A.jsx('button', { type: 'button', className: 'rail-arrow rail-arrow--right', onClick: () => move(1),
-        'aria-label': usage ? 'Ver próxima cena' : 'Ver próximo mapa', children: A.jsx(ge, {}) }),
-      !usage && A.jsx('button', { type: 'button', className: 'rail-pause', onClick: () => setPaused(value => !value),
-        'aria-pressed': paused, children: paused ? 'Retomar carrossel' : 'Pausar carrossel' })
+      usage ? navigationButton(1) : A.jsxs('div', { className: 'map-rail-controls', children: [
+        navigationButton(-1),
+        A.jsx('button', { type: 'button', className: 'rail-pause', onClick: () => setPaused(value => !value),
+          children: paused ? 'Continuar' : 'Pausar' }),
+        navigationButton(1)
+      ] })
     ] }),
     !usage && A.jsx('dialog', { ref: dialogRef, className: 'map-dialog', 'aria-labelledby': 'preview-title',
       onClose: () => setPreview(null), onClick: event => { if (event.target === event.currentTarget) dialogRef.current.close(); },
