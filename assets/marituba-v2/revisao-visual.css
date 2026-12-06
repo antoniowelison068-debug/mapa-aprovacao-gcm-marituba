@@ -81,20 +81,12 @@
 }
 .purchase-safety .guarantee-card h2 { color: #112845; }
 .purchase-safety .guarantee-card p { color: #354356; }
-.guarantee-medal {
-  display: grid;
-  place-content: center;
-  place-items: center;
-  width: 80px;
-  height: 80px;
-  margin: 0 auto 13px;
-  color: #152641;
-  background: #f8e9bd;
-  border: 5px double #c39139;
-  border-radius: 50%;
+.guarantee-seal {
+  display: block;
+  width: min(170px, 100%);
+  height: auto;
+  margin: 0 auto 10px;
 }
-.guarantee-medal strong { font-size: 31px; line-height: 1; }
-.guarantee-medal span { font-size: 12px; font-weight: 700; }
 .purchase-safety .safety-cards article { border: 1px solid #e8dbbd; background: #fff; }
 .access-steps { background: #efeadd; }
 .access-steps .steps-grid article { border-color: #e3d8c0; }
