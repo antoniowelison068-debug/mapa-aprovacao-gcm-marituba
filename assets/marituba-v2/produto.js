@@ -392,7 +392,7 @@ function OfferSection() {
     children: A.jsxs('div', {
       className: 'content content--720 section-flow',
       children: [
-        A.jsx(Ge, {children: 'Tudo o que você recebe no Mapa da Aprovação'}),
+        A.jsx(Ge, {children: 'Tudo o que será liberado para você hoje'}),
         A.jsxs('article', {
           className: 'plan-card',
           id: 'checkout',
