@@ -647,3 +647,15 @@
 .map-rail-controls .rail-pause { min-width: 76px; font-size: .9375rem; font-weight: 700; }
 .map-rail-controls button:hover { background: transparent; color: #0f8841; }
 .map-rail-controls button:focus-visible { outline: 2px solid #0f8841; outline-offset: 1px; }
+
+.delivery-examples { background: #f9f7f1; }
+.delivery-examples .section-flow { gap: 18px; }
+.delivery-examples .gallery-rail { padding-bottom: 0; }
+.delivery-examples .rail { gap: 16px; }
+.delivery-examples .study-card { flex-basis: min(85vw, 348px); }
+.delivery-examples .study-card img {
+  display: block;
+  aspect-ratio: 9 / 16;
+  border-radius: 13px;
+  pointer-events: none;
+}
