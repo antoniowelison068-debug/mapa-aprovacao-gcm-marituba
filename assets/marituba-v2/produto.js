@@ -389,7 +389,6 @@ function DeliveryExamples() {
   const examples = [
     ['/assets/marituba-v2/conversa-01.webp', 'Entrega por e-mail', 'Print sobre receber o material por e-mail e imprimir em casa.'],
     ['/assets/marituba-v2/conversa-02.webp', 'Revisão no papel', 'Print com uma folha de Informática impressa.'],
-    ['/assets/marituba-v2/conversa-03.webp', 'Mapa impresso', 'Print com um mapa de Conhecimentos Específicos encadernado.'],
     ['/assets/marituba-v2/conversa-04.webp', 'Impressão da capa', 'Print com a capa do Mapa impressa.']
   ];
   return A.jsx('section', {
