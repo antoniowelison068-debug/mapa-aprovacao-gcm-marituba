@@ -398,8 +398,8 @@ function DeliveryExamples() {
       className: 'content content--1040 section-flow',
       children: [
         A.jsx(Ge, {
-          children: 'Veja como o Mapa chega até você',
-          lead: 'Receba o material por e-mail e imprima as folhas que quiser revisar.'
+          children: 'Transforme seus mapas em uma apostila de revisão',
+          lead: 'Receba o PDF por e-mail, imprima as folhas que quiser e organize sua apostila por disciplina.'
         }),
         A.jsx(Je, {items: examples, usage: true})
       ]
