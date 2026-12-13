@@ -90,13 +90,14 @@ Error generating stack: `+e.message+`
       if (!cycle || !isVisible || document.hidden || preference.matches || paused || drag.current || dialogRef.current?.open ||
           now < waitUntil.current || rail.matches(':hover, :focus-within')) return;
       if (rail.scrollLeft !== lastScroll) position = rail.scrollLeft;
-      position = cycle + ((position - cycle + elapsed * (usage ? .043 : .033)) % cycle + cycle) % cycle;
+      const autoplaySpeed = covers ? -.033 : usage ? .043 : .033;
+      position = cycle + ((position - cycle + elapsed * autoplaySpeed) % cycle + cycle) % cycle;
       rail.scrollLeft = position;
       lastScroll = rail.scrollLeft;
     }
     frame = requestAnimationFrame(tick);
     return () => { visible.disconnect(); size.disconnect(); cancelAnimationFrame(frame); };
-  }, [items.length, paused, usage]);
+  }, [items.length, paused, usage, covers]);
 
   C.useEffect(() => {
     if (preview && !dialogRef.current?.open) dialogRef.current.showModal();
