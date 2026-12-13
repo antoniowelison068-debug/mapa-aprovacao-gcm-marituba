@@ -603,9 +603,11 @@
   mask-image: var(--edge-fade);
 }
 
-#previas .gallery-card { flex-basis: 306px; }
+#previas .gallery-card,
+#disciplinas .subject-cover { flex-basis: 306px; }
 @media (max-width: 560px) {
-  #previas .gallery-card { flex-basis: 82vw; }
+  #previas .gallery-card,
+  #disciplinas .subject-cover { flex-basis: 82vw; }
 }
 
 #checkout a.btn {
@@ -671,9 +673,8 @@
   padding: 9px 16px 14px;
 }
 .subject-covers .subject-cover {
-  flex-basis: min(57vw, 224px);
   margin: 0;
-  padding: 4px 0;
+  padding: 0;
   border: 0;
   border-radius: 0;
   background: transparent;
@@ -684,7 +685,10 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 700 / 990;
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
   border-radius: 8px;
   box-shadow: 0 4px 11px #17273924;
 }
