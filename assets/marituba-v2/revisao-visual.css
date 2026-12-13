@@ -659,3 +659,32 @@
   border-radius: 13px;
   pointer-events: none;
 }
+
+.subject-covers {
+  padding-block: clamp(24px, 6vw, 42px) clamp(32px, 7vw, 50px);
+  background: #eeefe7;
+}
+.subject-covers .section-flow { gap: 12px; }
+.subject-covers .gallery-rail { padding-bottom: 0; }
+.subject-covers .rail {
+  gap: clamp(12px, 3vw, 22px);
+  padding: 9px 16px 14px;
+}
+.subject-covers .subject-cover {
+  flex-basis: min(57vw, 224px);
+  margin: 0;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+.subject-covers .subject-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  border-radius: 8px;
+  box-shadow: 0 4px 11px #17273924;
+}

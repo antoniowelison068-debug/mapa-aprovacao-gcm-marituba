@@ -31,7 +31,8 @@ Error generating stack: `+e.message+`
   estimate: 'R$ 19,90',
   mockup: '/assets/marituba-v2/capa-bonus-4.webp',
   text: 'Resolva as questões, confira os comentários e volte aos temas em que você errou.'
-}],faqs:[[`Quais são as cinco disciplinas?`,`Legislação, Conhecimentos Específicos, Língua Portuguesa, Matemática e Raciocínio Lógico e Informática.`],[`O que vem no pacote?`,`O PDF com 100 mapas visuais, 2 simulados, o Caderno de Erros e Pegadinhas o Roteiro de Estudos de 30 Dias e as 500 Questões Comentadas.`],[`Posso estudar pelo celular ou imprimir?`,`Sim. O material principal vem em PDF, com páginas em tamanho A4. Você pode abri-lo no celular ou imprimir as páginas que quiser.`],[`O material prepara para qual etapa?`,`O foco é a revisão das disciplinas da prova objetiva da Guarda Civil Municipal de Marituba, no Pará.`],[`Como recebo o material?`,`O material é enviado ao e-mail informado na compra.`],[`Quanto custa e qual é a garantia?`,`O pacote custa ${O.price}. ${O.guarantee}`]]},Le=o((e=>{var t=Symbol.for(`react.transitional.element`),n=Symbol.for(`react.fragment`);function r(e,n,r){var i=null;if(r!==void 0&&(i=``+r),n.key!==void 0&&(i=``+n.key),`key`in n)for(var a in r={},n)a!==`key`&&(r[a]=n[a]);else r=n;return n=r.ref,{$$typeof:t,type:e,key:i,ref:n===void 0?null:n,props:r}}e.Fragment=n,e.jsx=r,e.jsxs=r})),A=o(((e,t)=>{t.exports=Le()}))(),Re={legislacao:`/assets/marituba-v2/produto-1d93bcdc7fc5c8.webp`,especificos:`/assets/marituba-v2/produto-146a5fb1fd8dcd.webp`,portugues:`/assets/marituba-v2/produto-42e0b9f6b65c18.webp`,matematica:`/assets/marituba-v2/produto-24e78e8af34c15.webp`,informatica:`/assets/marituba-v2/produto-e7881f10e2a1f9.webp`},ze={capa:`/assets/marituba-v2/produto-d2642905d72eba.webp`,sumario:`/assets/marituba-v2/produto-65f710b9887e9c.webp`,legislacao:`/assets/marituba-v2/produto-f5391c02da1982.webp`,especificos:`/assets/marituba-v2/produto-babacedb67bde2.webp`,portugues:`/assets/marituba-v2/produto-6ac611ef84758f.webp`,matematica:`/assets/marituba-v2/produto-a773f51953a6d7.webp`,informatica:`/assets/marituba-v2/produto-a8a5d86acd4b6e.webp`},Be=[ve,we,Oe,ue,Se,Ne],Ve=[we,ue,Ne,Se],He=[`100 mapas visuais das 5 disciplinas do edital`,`Legislação de Marituba organizada por tema`,`Questões e pegadinhas comentadas`,`Consulta no celular, tablet ou computador`,`Folhas em tamanho A4 para imprimir e anotar`],Ue=`QUERO O MAPA DA APROVAÇÃO`;function We({label:e=Ue,href:t=`#oferta`}){return(0,A.jsxs)(`a`,{className:`btn`,href:t,children:[e,(0,A.jsx)(`span`,{"aria-hidden":`true`,children:`→`})]})}function Ge({children:e,lead:t}){return(0,A.jsxs)(`header`,{className:`section-title`,children:[(0,A.jsx)(`h2`,{children:e}),t&&(0,A.jsx)(`p`,{children:t})]})}function Ke(){return(0,A.jsxs)(A.Fragment,{children:[k.hero.titleBefore,(0,A.jsx)(`em`,{children:k.hero.titleEmphasis}),k.hero.titleAfter]})}function qe({variant:e=`hero`}){if(e===`hero`)return (0,A.jsx)(`img`,{className:`new-hero-image`,src:`/assets/marituba-v2/mockup-hero.webp`,alt:`Capa do Mapa da Aprovação GCM de Marituba com folhas reais e uma amostra no celular`,width:1000,height:645,fetchPriority:`high`,decoding:`async`});if(e===`receive`||e===`compact`)return (0,A.jsx)(`img`,{className:`new-pack-image`,src:e===`receive`?`/assets/marituba-v2/mockup-colecao.webp`:`/assets/marituba-v2/mockup-oferta.webp`,alt:`Capa do Mapa da Aprovação GCM Marituba, amostras reais e quatro bônus`,width:1200,height:884,loading:`lazy`,decoding:`async`});return(0,A.jsxs)(`div`,{className:`product-composition product-composition--${e}`,children:[{hero:[`legislacao`,`especificos`,`matematica`],pitch:[`sumario`],receive:[`legislacao`,`especificos`,`portugues`,`matematica`,`informatica`],compact:[`legislacao`,`informatica`]}[e].map((t,n)=>(0,A.jsx)(`img`,{className:`product-sheet product-sheet--${n+1}`,src:ze[t],alt:``,width:`700`,height:`990`,loading:e===`hero`?void 0:`lazy`},t)),(0,A.jsx)(`img`,{className:`product-cover`,src:ze.capa,alt:`Capa do ${k.name}`,width:`700`,height:`990`,loading:e===`hero`?void 0:`lazy`,fetchPriority:e===`hero`?`high`:void 0}),e===`hero`&&(0,A.jsxs)(A.Fragment,{children:[(0,A.jsx)(`div`,{className:`product-device`,"aria-hidden":`true`,children:(0,A.jsx)(`img`,{src:ze.portugues,alt:``,width:`700`,height:`990`})}),(0,A.jsxs)(`div`,{className:`quantity-seal`,"aria-hidden":`true`,children:[(0,A.jsx)(`strong`,{children:`100`}),(0,A.jsxs)(`span`,{children:[`MAPAS`,(0,A.jsx)(`br`,{}),`VISUAIS`]})]})]}),e===`receive`&&(0,A.jsx)(`div`,{className:`product-bonuses`,"aria-hidden":`true`,children:k.bonuses.map(e=>(0,A.jsx)(`img`,{src:e.mockup,alt:``,width:`760`,height:`570`,loading:`lazy`},e.title))})]})}function Je({items = k.gallery, usage = false}) {
+}],faqs:[[`Quais são as cinco disciplinas?`,`Legislação, Conhecimentos Específicos, Língua Portuguesa, Matemática e Raciocínio Lógico e Informática.`],[`O que vem no pacote?`,`O PDF com 100 mapas visuais, 2 simulados, o Caderno de Erros e Pegadinhas o Roteiro de Estudos de 30 Dias e as 500 Questões Comentadas.`],[`Posso estudar pelo celular ou imprimir?`,`Sim. O material principal vem em PDF, com páginas em tamanho A4. Você pode abri-lo no celular ou imprimir as páginas que quiser.`],[`O material prepara para qual etapa?`,`O foco é a revisão das disciplinas da prova objetiva da Guarda Civil Municipal de Marituba, no Pará.`],[`Como recebo o material?`,`O material é enviado ao e-mail informado na compra.`],[`Quanto custa e qual é a garantia?`,`O pacote custa ${O.price}. ${O.guarantee}`]]},Le=o((e=>{var t=Symbol.for(`react.transitional.element`),n=Symbol.for(`react.fragment`);function r(e,n,r){var i=null;if(r!==void 0&&(i=``+r),n.key!==void 0&&(i=``+n.key),`key`in n)for(var a in r={},n)a!==`key`&&(r[a]=n[a]);else r=n;return n=r.ref,{$$typeof:t,type:e,key:i,ref:n===void 0?null:n,props:r}}e.Fragment=n,e.jsx=r,e.jsxs=r})),A=o(((e,t)=>{t.exports=Le()}))(),Re={legislacao:`/assets/marituba-v2/produto-1d93bcdc7fc5c8.webp`,especificos:`/assets/marituba-v2/produto-146a5fb1fd8dcd.webp`,portugues:`/assets/marituba-v2/produto-42e0b9f6b65c18.webp`,matematica:`/assets/marituba-v2/produto-24e78e8af34c15.webp`,informatica:`/assets/marituba-v2/produto-e7881f10e2a1f9.webp`},ze={capa:`/assets/marituba-v2/produto-d2642905d72eba.webp`,sumario:`/assets/marituba-v2/produto-65f710b9887e9c.webp`,legislacao:`/assets/marituba-v2/produto-f5391c02da1982.webp`,especificos:`/assets/marituba-v2/produto-babacedb67bde2.webp`,portugues:`/assets/marituba-v2/produto-6ac611ef84758f.webp`,matematica:`/assets/marituba-v2/produto-a773f51953a6d7.webp`,informatica:`/assets/marituba-v2/produto-a8a5d86acd4b6e.webp`},Be=[ve,we,Oe,ue,Se,Ne],Ve=[we,ue,Ne,Se],He=[`100 mapas visuais das 5 disciplinas do edital`,`Legislação de Marituba organizada por tema`,`Questões e pegadinhas comentadas`,`Consulta no celular, tablet ou computador`,`Folhas em tamanho A4 para imprimir e anotar`],Ue=`QUERO O MAPA DA APROVAÇÃO`;function We({label:e=Ue,href:t=`#oferta`}){return(0,A.jsxs)(`a`,{className:`btn`,href:t,children:[e,(0,A.jsx)(`span`,{"aria-hidden":`true`,children:`→`})]})}function Ge({children:e,lead:t}){return(0,A.jsxs)(`header`,{className:`section-title`,children:[(0,A.jsx)(`h2`,{children:e}),t&&(0,A.jsx)(`p`,{children:t})]})}function Ke(){return(0,A.jsxs)(A.Fragment,{children:[k.hero.titleBefore,(0,A.jsx)(`em`,{children:k.hero.titleEmphasis}),k.hero.titleAfter]})}function qe({variant:e=`hero`}){if(e===`hero`)return (0,A.jsx)(`img`,{className:`new-hero-image`,src:`/assets/marituba-v2/mockup-hero.webp`,alt:`Capa do Mapa da Aprovação GCM de Marituba com folhas reais e uma amostra no celular`,width:1000,height:645,fetchPriority:`high`,decoding:`async`});if(e===`receive`||e===`compact`)return (0,A.jsx)(`img`,{className:`new-pack-image`,src:e===`receive`?`/assets/marituba-v2/mockup-colecao.webp`:`/assets/marituba-v2/mockup-oferta.webp`,alt:`Capa do Mapa da Aprovação GCM Marituba, amostras reais e quatro bônus`,width:1200,height:884,loading:`lazy`,decoding:`async`});return(0,A.jsxs)(`div`,{className:`product-composition product-composition--${e}`,children:[{hero:[`legislacao`,`especificos`,`matematica`],pitch:[`sumario`],receive:[`legislacao`,`especificos`,`portugues`,`matematica`,`informatica`],compact:[`legislacao`,`informatica`]}[e].map((t,n)=>(0,A.jsx)(`img`,{className:`product-sheet product-sheet--${n+1}`,src:ze[t],alt:``,width:`700`,height:`990`,loading:e===`hero`?void 0:`lazy`},t)),(0,A.jsx)(`img`,{className:`product-cover`,src:ze.capa,alt:`Capa do ${k.name}`,width:`700`,height:`990`,loading:e===`hero`?void 0:`lazy`,fetchPriority:e===`hero`?`high`:void 0}),e===`hero`&&(0,A.jsxs)(A.Fragment,{children:[(0,A.jsx)(`div`,{className:`product-device`,"aria-hidden":`true`,children:(0,A.jsx)(`img`,{src:ze.portugues,alt:``,width:`700`,height:`990`})}),(0,A.jsxs)(`div`,{className:`quantity-seal`,"aria-hidden":`true`,children:[(0,A.jsx)(`strong`,{children:`100`}),(0,A.jsxs)(`span`,{children:[`MAPAS`,(0,A.jsx)(`br`,{}),`VISUAIS`]})]})]}),e===`receive`&&(0,A.jsx)(`div`,{className:`product-bonuses`,"aria-hidden":`true`,children:k.bonuses.map(e=>(0,A.jsx)(`img`,{src:e.mockup,alt:``,width:`760`,height:`570`,loading:`lazy`},e.title))})]})}function Je({items = k.gallery, usage = false, covers = false}) {
+  const previewEnabled = !usage && !covers;
   const railRef = C.useRef(null);
   const stageRef = C.useRef(null);
   const dialogRef = C.useRef(null);
@@ -128,6 +129,14 @@ Error generating stack: `+e.message+`
 
   function card(item, key, copy) {
     const [source, label, alt] = item;
+    if (covers) {
+      return A.jsx('figure', { className: 'gallery-card subject-cover', 'aria-hidden': copy || undefined,
+        children: A.jsx('img', {
+          src: '/assets/marituba-v2/disciplinas/' + source + '.webp', alt: copy ? '' : label, width: 480, height: 640,
+          loading: 'lazy', decoding: 'async', draggable: false
+        })
+      }, key);
+    }
     const image = A.jsx('img', { src: usage ? source : ze[source], alt, width: usage ? 640 : 700, height: usage ? 800 : 990,
       loading: 'eager', decoding: 'async', draggable: false });
     return A.jsx('figure', { className: 'gallery-card' + (usage ? ' study-card' : ''), 'aria-hidden': copy || undefined,
@@ -138,8 +147,8 @@ Error generating stack: `+e.message+`
 
   function navigationButton(direction) {
     const previous = direction < 0;
-    const label = previous ?
-      (usage ? 'Ver cena anterior' : 'Ver mapa anterior') :
+    const label = covers ? (previous ? 'Ver capa anterior' : 'Ver próxima capa') :
+      previous ? (usage ? 'Ver cena anterior' : 'Ver mapa anterior') :
       (usage ? 'Ver próxima cena' : 'Ver próximo mapa');
 
     return A.jsx('button', {
@@ -155,7 +164,7 @@ Error generating stack: `+e.message+`
     A.jsxs('div', { className: 'rail-stage gallery-rail' + (usage ? ' study-rail' : ''), ref: stageRef, children: [
       usage && navigationButton(-1),
       A.jsx('div', { className: 'rail rail--loop rail--seamless', ref: railRef, tabIndex: 0,
-        'aria-label': usage ? 'Cenas de demonstração do material' : 'Páginas reais do material',
+        'aria-label': covers ? 'Capas das cinco disciplinas' : usage ? 'Cenas de demonstração do material' : 'Páginas reais do material',
         onScrollEnd: event => { if (!drag.current) syncPosition(event.currentTarget); },
         onPointerDown: pointerDown, onPointerMove: pointerMove, onPointerUp: pointerEnd,
         onPointerCancel: pointerEnd, onPointerLeave: () => { if (!drag.current?.moved) pointerEnd(); },
@@ -172,7 +181,7 @@ Error generating stack: `+e.message+`
         navigationButton(1)
       ] })
     ] }),
-    !usage && A.jsx('dialog', { ref: dialogRef, className: 'map-dialog', 'aria-labelledby': 'preview-title',
+    previewEnabled && A.jsx('dialog', { ref: dialogRef, className: 'map-dialog', 'aria-labelledby': 'preview-title',
       onClose: () => setPreview(null), onClick: event => { if (event.target === event.currentTarget) dialogRef.current.close(); },
       children: preview && A.jsxs('div', { className: 'map-dialog-inner', children: [
         A.jsxs('div', { className: 'map-dialog-header', children: [
@@ -496,7 +505,24 @@ function OfferSection() {
   });
 }
 
-function Ze(){return(0,C.useEffect)(()=>{let e=window.location.hash;[`#previas`,`#oferta`,`#como-funciona`,`#dia-a-dia`,`#bonus`,`#conversas`,`#garantia`].includes(e)&&document.getElementById(e.slice(1))?.scrollIntoView({behavior:`instant`})},[]),(0,A.jsxs)(A.Fragment,{children:[(0,A.jsxs)(`main`,{children:[(0,A.jsx)(`section`,{className:`hero`,children:(0,A.jsxs)(`div`,{className:`content content--860 hero-flow`,children:[(0,A.jsxs)(`p`,{className:`hero-pill`,children:[(0,A.jsx)(`span`,{"aria-hidden":`true`}),k.name]}),(0,A.jsx)(`h1`,{children:(0,A.jsx)(Ke,{})}),(0,A.jsx)(`div`,{className:`hero-media`,children:(0,A.jsx)(qe,{})}),(0,A.jsx)(`p`,{className:`hero-sub`,children:k.hero.subtitle}),(0,A.jsx)(We,{label:`VER OS MAPAS POR DENTRO`,href:`#previas`}),(0,A.jsx)(`ul`,{className:`hero-bullets`,children:k.hero.bullets.map(e=>(0,A.jsxs)(`li`,{children:[(0,A.jsx)(fe,{size:20,"aria-hidden":`true`}),(0,A.jsx)(`span`,{children:e})]},e))})]})}),(0,A.jsx)(`section`,{className:`section pain`,children:(0,A.jsxs)(`div`,{className:`content content--880 section-flow`,children:[(0,A.jsx)(Ge,{children:k.pain.title}),(0,A.jsx)(`div`,{className:`pain-grid`,children:k.pain.items.map((e,t)=>{let n=Be[t];return(0,A.jsxs)(`div`,{className:`pain-chip`,children:[(0,A.jsx)(n,{size:18,"aria-hidden":`true`}),(0,A.jsx)(`span`,{children:e})]},e)})}),A.jsxs('p', {
+const subjectCovers = [
+  ['portugues', 'Capa de Língua Portuguesa'],
+  ['matematica', 'Capa de Matemática e Raciocínio Lógico'],
+  ['informatica', 'Capa de Informática'],
+  ['legislacao', 'Capa de Legislação'],
+  ['conhecimentos-especificos', 'Capa de Conhecimentos Específicos']
+];
+
+function SubjectCovers() {
+  return A.jsx('section', {className: 'section section--tint subject-covers', id: 'disciplinas',
+    children: A.jsxs('div', {className: 'content content--1180 section-flow', children: [
+      A.jsx(Ge, {lead: 'Encontre os mapas organizados por matéria no PDF.', children: 'As 5 disciplinas do edital'}),
+      A.jsx(Je, {items: subjectCovers, covers: true})
+    ]})
+  });
+}
+
+function Ze(){return(0,C.useEffect)(()=>{let e=window.location.hash;[`#previas`,`#disciplinas`,`#oferta`,`#como-funciona`,`#dia-a-dia`,`#bonus`,`#conversas`,`#garantia`].includes(e)&&document.getElementById(e.slice(1))?.scrollIntoView({behavior:`instant`})},[]),(0,A.jsxs)(A.Fragment,{children:[(0,A.jsxs)(`main`,{children:[(0,A.jsx)(`section`,{className:`hero`,children:(0,A.jsxs)(`div`,{className:`content content--860 hero-flow`,children:[(0,A.jsxs)(`p`,{className:`hero-pill`,children:[(0,A.jsx)(`span`,{"aria-hidden":`true`}),k.name]}),(0,A.jsx)(`h1`,{children:(0,A.jsx)(Ke,{})}),(0,A.jsx)(`div`,{className:`hero-media`,children:(0,A.jsx)(qe,{})}),(0,A.jsx)(`p`,{className:`hero-sub`,children:k.hero.subtitle}),(0,A.jsx)(We,{label:`VER OS MAPAS POR DENTRO`,href:`#previas`}),(0,A.jsx)(`ul`,{className:`hero-bullets`,children:k.hero.bullets.map(e=>(0,A.jsxs)(`li`,{children:[(0,A.jsx)(fe,{size:20,"aria-hidden":`true`}),(0,A.jsx)(`span`,{children:e})]},e))})]})}),(0,A.jsx)(`section`,{className:`section pain`,children:(0,A.jsxs)(`div`,{className:`content content--880 section-flow`,children:[(0,A.jsx)(Ge,{children:k.pain.title}),(0,A.jsx)(`div`,{className:`pain-grid`,children:k.pain.items.map((e,t)=>{let n=Be[t];return(0,A.jsxs)(`div`,{className:`pain-chip`,children:[(0,A.jsx)(n,{size:18,"aria-hidden":`true`}),(0,A.jsx)(`span`,{children:e})]},e)})}),A.jsxs('p', {
   className: 'bridge',
   children: [
     k.pain.bridge.before,
@@ -505,7 +531,7 @@ function Ze(){return(0,C.useEffect)(()=>{let e=window.location.hash;[`#previas`,
     A.jsx('strong', {children: k.pain.bridge.features}),
     k.pain.bridge.after
   ]
-})]})}),(0,A.jsx)(`section`,{className:`section section--tint gallery`,id:`previas`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{lead:`Selecione uma página para ampliar.`,children:`Veja um mapa de cada disciplina`}),(0,A.jsx)(Je,{})]})}),(0,A.jsx)(Ye,{}),(0,A.jsx)(Xe,{}),(0,A.jsx)(`section`,{className:`section study`,id:`dia-a-dia`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{lead:`No ônibus, na pausa ou em casa. Revise no celular, no tablet, no notebook ou no papel.`,children:`Veja como usar os mapas no dia a dia`}),A.jsxs('div', {
+})]})}),(0,A.jsx)(`section`,{className:`section section--tint gallery`,id:`previas`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{lead:`Selecione uma página para ampliar.`,children:`Veja um mapa de cada disciplina`}),(0,A.jsx)(Je,{})]})}),(0,A.jsx)(SubjectCovers,{}),(0,A.jsx)(Ye,{}),(0,A.jsx)(Xe,{}),(0,A.jsx)(`section`,{className:`section study`,id:`dia-a-dia`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{lead:`No ônibus, na pausa ou em casa. Revise no celular, no tablet, no notebook ou no papel.`,children:`Veja como usar os mapas no dia a dia`}),A.jsxs('div', {
   className: 'study-gallery',
   children: [
     A.jsx(Je, {usage: true, items: k.scenes}),
