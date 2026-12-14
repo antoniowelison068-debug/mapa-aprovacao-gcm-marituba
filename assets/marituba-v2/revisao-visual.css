@@ -692,3 +692,6 @@
   border-radius: 8px;
   box-shadow: 0 4px 11px #17273924;
 }
+
+#pra-voce .pain-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#pra-voce .pain-chip { font-size: clamp(.875rem, 2.4vw, 1rem); line-height: 1.4; }
