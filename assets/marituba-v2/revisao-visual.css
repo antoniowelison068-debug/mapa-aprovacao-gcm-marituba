@@ -723,25 +723,25 @@
   font-size: .875rem;
   line-height: 1.38;
 }
-#desafios-da-revisao [data-topic="prazos"] {
+#desafios-da-revisao [data-topic="apostilas"] {
   --challenge-surface: #fff5df;
   --challenge-border: #ead7a6;
   --challenge-icon: #79520d;
   --challenge-icon-surface: #f8e8bc;
 }
-#desafios-da-revisao [data-topic="busca"] {
+#desafios-da-revisao [data-topic="resumos"] {
   --challenge-surface: #eef5ff;
   --challenge-border: #cbdcf0;
   --challenge-icon: #244a77;
   --challenge-icon-surface: #dfeaf9;
 }
-#desafios-da-revisao [data-topic="contas"] {
+#desafios-da-revisao [data-topic="memoria"] {
   --challenge-surface: #ecf6ed;
   --challenge-border: #c6dfca;
   --challenge-icon: #235e3e;
   --challenge-icon-surface: #d7eedc;
 }
-#desafios-da-revisao [data-topic="enunciado"] {
+#desafios-da-revisao [data-topic="cursos"] {
   --challenge-surface: #fdf0ef;
   --challenge-border: #efd1ca;
   --challenge-icon: #913b31;

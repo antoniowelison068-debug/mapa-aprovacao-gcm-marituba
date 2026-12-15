@@ -548,12 +548,11 @@ function SubjectCovers() {
   });
 }
 
-const ReviewCalculator = w({
-  name: 'calculator',
+const ReviewPencil = w({
+  name: 'pencil',
   size: 24,
   node: [
-    ['rect', {x: 5, y: 2, width: 14, height: 20, rx: 2, key: 'body'}],
-    ['path', {d: 'M8 7h8M9 11h.01M12 11h.01M15 11h.01M9 15h.01M12 15h.01M15 15h.01M9 18h.01M12 18h.01M15 18h.01', key: 'keys'}]
+    ['path', {d: 'M15 5l4 4M4 20l4.5-1 11-11a2.8 2.8 0 0 0-4-4l-11 11L4 20z', key: 'pencil'}]
   ]
 });
 
@@ -573,10 +572,10 @@ A.jsxs('p', {className: 'hero-revision-note', children: [
   children: A.jsxs('div', {className: 'content content--880 section-flow', children: [
     A.jsx(Ge, {children: 'Estudar pra GCM de Marituba não precisa ser um sofrimento.'}),
     A.jsx('div', {className: 'pain-grid', role: 'list', children: [
-      ['prazos', 'Qual é o prazo pra tomar posse mesmo?', ve],
-      ['busca', 'Cadê a lei da Guarda de Marituba?', Ae],
-      ['contas', 'Mudaram os números e você travou na conta?', ReviewCalculator],
-      ['enunciado', 'Passou batido pelo “exceto” e marcou errado?', Ne],
+      ['apostilas', 'Apostilas sem fim.', ce],
+      ['resumos', 'Resumos à mão.', ReviewPencil],
+      ['memoria', 'Lê e esquece em 24h.', ue],
+      ['cursos', 'Cursinhos caros', be],
     ].map(([topic, text, Icon]) => A.jsxs('div', {className: 'pain-chip', role: 'listitem', 'data-topic': topic, children: [
       A.jsx('span', {className: 'challenge-icon', 'aria-hidden': true, children: A.jsx(Icon, {size: 19})}),
       A.jsx('span', {children: text})
