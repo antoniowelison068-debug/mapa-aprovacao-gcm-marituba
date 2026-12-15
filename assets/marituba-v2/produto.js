@@ -580,7 +580,11 @@ A.jsxs('p', {className: 'hero-revision-note', children: [
       A.jsx('span', {className: 'challenge-icon', 'aria-hidden': true, children: A.jsx(Icon, {size: 19})}),
       A.jsx('span', {children: text})
     ]}, topic))}),
-    A.jsx('p', {className: 'bridge', children: 'Dá pra organizar a revisão um assunto por vez. Nas folhas abaixo, veja como isso funciona na prática.'})
+    A.jsxs('p', {className: 'bridge', children: [
+      'Quem de fato é aprovado estuda em um ',
+      A.jsx('strong', {children: 'formato já validado, que o cérebro guarda de verdade'}),
+      '.'
+    ]})
   ]})
 }),(0,A.jsx)(`section`,{className:`section section--tint gallery`,id:`previas`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{children:`Veja 3 mapas de cada disciplina`}),(0,A.jsx)(Je,{})]})}),(0,A.jsx)(SubjectCovers,{}),(0,A.jsx)(Ye,{}),(0,A.jsx)(Xe,{}),
 A.jsx('section', {className: 'section pain', id: 'pra-voce',
