@@ -6,17 +6,65 @@
 }
 
 .exam-date {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0 6px;
-  padding: 8px 12px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 7px 42px;
   background: #102541;
   color: #fff;
   font-size: 13px;
+  line-height: 1.35;
   text-align: center;
 }
-.exam-date a { color: #ffe2a3; font-weight: 700; text-underline-offset: 3px; }
+.exam-date-message,
+.exam-date-warning { grid-area: 1 / 1; }
+.exam-date a { color: #ffe2a3; font-weight: 700; text-underline-offset: 3px; white-space: nowrap; }
+.exam-date-warning { font-weight: 750; visibility: hidden; }
+.exam-date.is-warning { background: #a3232d; }
+.exam-date.is-warning .exam-date-message { visibility: hidden; }
+.exam-date.is-warning .exam-date-warning { visibility: visible; }
+.exam-date-toggle {
+  position: absolute;
+  inset-inline-end: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.exam-date-toggle[hidden] { display: none; }
+.exam-date-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.exam-date-toggle::before {
+  content: '';
+  width: 8px;
+  height: 10px;
+  border-inline: 2px solid currentColor;
+}
+.exam-date[data-paused] .exam-date-toggle::before {
+  width: 0;
+  height: 0;
+  border: 5px solid transparent;
+  border-inline-start: 8px solid currentColor;
+  margin-inline-start: 5px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .exam-date.is-warning:not([data-paused]) .exam-date-warning {
+    animation: exam-warning-pulse 850ms ease-in-out 2;
+  }
+}
+@keyframes exam-warning-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .76; }
+}
 .receive .section-flow { gap: 0; }
 .receive .section-title { margin-bottom: 24px; }
 .receive .receive-media, .receive .receive-card { width: min(100%, 660px); margin-inline: auto; }
