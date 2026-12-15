@@ -43,42 +43,32 @@ fbq('track', 'PageView');
         Prova objetiva prevista para <a href="https://cetapnet.selecao.net.br/informacoes/168/" target="_blank" rel="noopener noreferrer"><time datetime="2027-02-14">14/02/2027</time></a>
       </div>
       <div class="exam-date-warning" hidden>Não deixe pra revisar tudo em fevereiro.</div>
-      <button class="exam-date-toggle" type="button" aria-label="Pausar aviso automático" hidden></button>
     </div>
     <div id="root"></div>
     <script>
       (() => {
         const bar = document.querySelector('.exam-date');
         const warning = bar.querySelector('.exam-date-warning');
-        const toggle = bar.querySelector('.exam-date-toggle');
         const dateLink = bar.querySelector('a');
         const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
         let timer;
-        let paused = false;
 
         function schedule() {
           clearInterval(timer);
-          if (paused || reducedMotion.matches) return;
+          if (reducedMotion.matches) return;
           timer = setInterval(() => {
             if (!document.hidden && document.activeElement !== dateLink) {
               bar.classList.toggle('is-warning');
             }
-          }, 5200);
+          }, 3000);
         }
 
         function applyMotionPreference() {
           warning.hidden = reducedMotion.matches;
-          toggle.hidden = reducedMotion.matches;
           if (reducedMotion.matches) bar.classList.remove('is-warning');
           schedule();
         }
 
-        toggle.addEventListener('click', () => {
-          paused = !paused;
-          bar.toggleAttribute('data-paused', paused);
-          toggle.setAttribute('aria-label', paused ? 'Retomar aviso automático' : 'Pausar aviso automático');
-          schedule();
-        });
         reducedMotion.addEventListener('change', applyMotionPreference);
         applyMotionPreference();
       })();
