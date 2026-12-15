@@ -43,7 +43,7 @@ Error generating stack: `+e.message+`
     ['Questão comentada e resumo para fixar', 'Tente resolver a questão, confira o porquê da resposta e guarde o essencial para a próxima revisão.']
   ],
   close: 'Abra o tema de hoje e comece a revisar com o mapa pronto.'
-},comparison:{title:`A mesma regra, em dois formatos`,lead:`Compare a explicação em texto com a folha que organiza a sequência: publicação, posse e exercício.`,sourceUrl:`https://marituba.pa.gov.br/site/lei-municipal-no-03698-de-06-de-abril-de-1998/`},scenes:[
+},comparison:{title:`No mapa, você entende a lei batendo o olho`,lead:`Arraste pro lado e veja a mesma regra no texto da lei e no mapa mental.`,sourceUrl:`https://marituba.pa.gov.br/site/lei-municipal-no-03698-de-06-de-abril-de-1998/`},scenes:[
   ['/assets/marituba-v2/rotina-onibus.webp', 'No ônibus', 'Passageiro revisando um mapa de Legislação no celular a caminho do trabalho.'],
   ['/assets/marituba-v2/rotina-apostila.webp', 'No papel', 'Apostila encadernada e folha de Legislação impressa ao lado de um caderno de anotações.'],
   ['/assets/marituba-v2/rotina-tablet.webp', 'No tablet', 'Pessoa anotando enquanto consulta um mapa de Língua Portuguesa no tablet.'],
@@ -306,7 +306,7 @@ function Xe() {
 
   return A.jsx('section', {className: 'section section--tint map-comparison', id: 'compare-formatos',
     children: A.jsxs('div', {className: 'content content--780 section-flow', children: [
-      A.jsx(Ge, {lead: 'Arraste o divisor para comparar o texto da lei com a folha sobre posse e exercício.', children: 'A mesma regra, em dois formatos'}),
+      A.jsx(Ge, {lead: k.comparison.lead, children: k.comparison.title}),
       A.jsxs('figure', {className: 'new-compare', children: [
         A.jsxs('div', {className: 'new-compare-sheet', style: {'--compare-position': position + '%'},
           onPointerDown: start, onPointerMove: move, onPointerUp: finish, onPointerCancel: finish, onLostPointerCapture: finish,
@@ -550,7 +550,7 @@ function SubjectCovers() {
   });
 }
 
-function Ze(){return(0,C.useEffect)(()=>{let e=window.location.hash;[`#pra-voce`,`#previas`,`#disciplinas`,`#comecar-revisao`,`#oferta`,`#como-funciona`,`#dia-a-dia`,`#bonus`,`#conversas`,`#garantia`].includes(e)&&document.getElementById(e.slice(1))?.scrollIntoView({behavior:`instant`})},[]),(0,A.jsxs)(A.Fragment,{children:[(0,A.jsxs)(`main`,{children:[(0,A.jsx)(`section`,{className:`hero`,children:(0,A.jsxs)(`div`,{className:`content content--860 hero-flow`,children:[(0,A.jsxs)(`p`,{className:`hero-pill`,children:[(0,A.jsx)(`span`,{"aria-hidden":`true`}),k.name]}),(0,A.jsx)(`h1`,{children:(0,A.jsx)(Ke,{})}),A.jsxs('p', {className: 'hero-sub', children: [
+function Ze(){return(0,C.useEffect)(()=>{let e=window.location.hash;[`#pra-voce`,`#previas`,`#disciplinas`,`#comecar-revisao`,`#oferta`,`#como-funciona`,`#compare-formatos`,`#dia-a-dia`,`#bonus`,`#conversas`,`#garantia`].includes(e)&&document.getElementById(e.slice(1))?.scrollIntoView({behavior:`instant`})},[]),(0,A.jsxs)(A.Fragment,{children:[(0,A.jsxs)(`main`,{children:[(0,A.jsx)(`section`,{className:`hero`,children:(0,A.jsxs)(`div`,{className:`content content--860 hero-flow`,children:[(0,A.jsxs)(`p`,{className:`hero-pill`,children:[(0,A.jsx)(`span`,{"aria-hidden":`true`}),k.name]}),(0,A.jsx)(`h1`,{children:(0,A.jsx)(Ke,{})}),A.jsxs('p', {className: 'hero-sub', children: [
   A.jsx('strong', {children: k.hero.subtitle.maps}),
   k.hero.subtitle.action,
   A.jsx('strong', {children: k.hero.subtitle.subjects}),
