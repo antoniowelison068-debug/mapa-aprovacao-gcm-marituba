@@ -123,7 +123,7 @@ function Je({items = k.gallery, usage = false, covers = false}) {
           now < waitUntil.current || rail.matches(':focus-visible') ||
           (mouseHover.matches && rail.matches(':hover'))) return;
       if (rail.scrollLeft !== lastScroll) position = rail.scrollLeft;
-      const autoplaySpeed = covers ? -.033 : usage ? .043 : .033;
+      const autoplaySpeed = covers ? -.044 : usage ? .057 : .044;
       position = cycle + ((position - cycle + elapsed * autoplaySpeed) % cycle + cycle) % cycle;
       rail.scrollLeft = position;
       lastScroll = rail.scrollLeft;
