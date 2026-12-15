@@ -725,21 +725,55 @@
   }
 }
 
+.hero-revision-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 0;
+  color: var(--text);
+  font-size: .8125rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: left;
+}
+.hero-revision-portraits {
+  display: flex;
+  flex: none;
+  align-items: center;
+}
+.hero-revision-portraits > span {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border: 2px solid #fffdf8;
+  border-radius: 50%;
+  background: #e3d3b6 url('/assets/marituba-v2/retratos-abertura.webp') no-repeat 0 center / 300% auto;
+  box-shadow: 0 1px 4px #211b133b;
+}
+.hero-revision-portraits > span + span { margin-inline-start: -6px; }
+.hero-revision-portraits > span:nth-child(2) { background-position-x: 50%; }
+.hero-revision-portraits > span:nth-child(3) { background-position-x: 100%; }
+
 @media (max-width: 560px) {
   .hero {
-    padding-block: clamp(16px, calc(10svh - 40px), 28px) clamp(16px, 3svh, 26px);
+    padding-block: clamp(14px, calc(9svh - 37px), 26px) clamp(16px, 3svh, 26px);
   }
-  .hero-flow { gap: clamp(10px, calc(6svh - 23px), 16px); }
+  .hero-flow { gap: clamp(8px, calc(4svh - 15px), 12px); }
   .hero-pill { padding: clamp(5px, 1svh, 8px) 12px; }
   .hero h1 {
     font-size: clamp(1.5625rem, min(7.4vw, calc(3.6svh + .3rem)), 2rem);
     line-height: 1.12;
   }
   .hero-media {
-    height: clamp(150px, min(60vw, calc(47svh - 86px)), 252px);
+    height: clamp(150px, min(60vw, calc(47svh - 98px)), 252px);
   }
   .hero-sub {
     font-size: clamp(.875rem, 2.25svh, .975rem);
     line-height: 1.42;
+  }
+  .hero-revision-note {
+    margin-block-start: -3px;
+    font-size: .75rem;
   }
 }

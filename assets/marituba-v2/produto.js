@@ -555,7 +555,12 @@ function Ze(){
   k.hero.subtitle.action,
   A.jsx('strong', {children: A.jsx('time', {dateTime: examDate.dateTime, children: examDate.textContent})}),
   '.'
-]}),(0,A.jsx)(We,{label:`VER OS MAPAS POR DENTRO`,href:`#previas`})]})}),A.jsx('section', {className: 'section pain', id: 'pra-voce',
+]}),A.jsx(We, {label: 'VER O MAPA DA APROVAÇÃO', href: '#previas'}),
+A.jsxs('p', {className: 'hero-revision-note', children: [
+  A.jsx('span', {className: 'hero-revision-portraits', role: 'img', 'aria-label': 'Retratos ilustrativos',
+    children: [0, 1, 2].map(index => A.jsx('span', {'aria-hidden': true}, index))}),
+  A.jsx('span', {children: 'Feito pra quem tá de olho na farda.'})
+]})]})}),A.jsx('section', {className: 'section pain', id: 'pra-voce',
   children: A.jsxs('div', {className: 'content content--880 section-flow', children: [
     A.jsx(Ge, {children: k.pain.title}),
     A.jsx('div', {className: 'pain-grid', role: 'list', children: k.pain.items.map((text, index) => {
