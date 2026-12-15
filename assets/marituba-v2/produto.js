@@ -560,11 +560,20 @@ A.jsxs('p', {className: 'hero-revision-note', children: [
   A.jsx('span', {className: 'hero-revision-portraits', role: 'img', 'aria-label': 'Retratos ilustrativos',
     children: [0, 1, 2].map(index => A.jsx('span', {'aria-hidden': true}, index))}),
   A.jsx('span', {children: 'Feito pra quem tá de olho na farda.'})
-]})]})}),A.jsx('section', {className: 'section pain',
-  children: A.jsx('div', {className: 'content content--880', children: A.jsx(Ge, {
-    children: 'Estudar pra GCM de Marituba não precisa ser um sofrimento.',
-    lead: 'Dá pra organizar a revisão um assunto por vez. Nas folhas abaixo, veja como isso funciona na prática.'
-  })})
+]})]})}),A.jsx('section', {className: 'section pain', id: 'desafios-da-revisao',
+  children: A.jsxs('div', {className: 'content content--880 section-flow', children: [
+    A.jsx(Ge, {children: 'Estudar pra GCM de Marituba não precisa ser um sofrimento.'}),
+    A.jsx('div', {className: 'pain-grid', role: 'list', children: [
+      ['Matéria espalhada', we],
+      ['Prazos que confundem', ve],
+      ['Fórmulas que dão branco', ue],
+      ['Pegadinhas da banca', Ne],
+    ].map(([text, Icon]) => A.jsxs('div', {className: 'pain-chip', role: 'listitem', children: [
+      A.jsx(Icon, {size: 18, 'aria-hidden': true}),
+      A.jsx('span', {children: text})
+    ]}, text))}),
+    A.jsx('p', {className: 'bridge', children: 'Dá pra organizar a revisão um assunto por vez. Nas folhas abaixo, veja como isso funciona na prática.'})
+  ]})
 }),(0,A.jsx)(`section`,{className:`section section--tint gallery`,id:`previas`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{children:`Veja 3 mapas de cada disciplina`}),(0,A.jsx)(Je,{})]})}),(0,A.jsx)(SubjectCovers,{}),(0,A.jsx)(Ye,{}),(0,A.jsx)(Xe,{}),
 A.jsx('section', {className: 'section pain', id: 'pra-voce',
   children: A.jsxs('div', {className: 'content content--880 section-flow', children: [
