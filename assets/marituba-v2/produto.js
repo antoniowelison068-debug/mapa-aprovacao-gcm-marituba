@@ -548,6 +548,15 @@ function SubjectCovers() {
   });
 }
 
+const ReviewCalculator = w({
+  name: 'calculator',
+  size: 24,
+  node: [
+    ['rect', {x: 5, y: 2, width: 14, height: 20, rx: 2, key: 'body'}],
+    ['path', {d: 'M8 7h8M9 11h.01M12 11h.01M15 11h.01M9 15h.01M12 15h.01M15 15h.01M9 18h.01M12 18h.01M15 18h.01', key: 'keys'}]
+  ]
+});
+
 function Ze(){
   const examDate = document.querySelector('.exam-date time');
   return(0,C.useEffect)(()=>{let e=window.location.hash;[`#desafios-da-revisao`,`#pra-voce`,`#previas`,`#disciplinas`,`#comecar-revisao`,`#oferta`,`#como-funciona`,`#compare-formatos`,`#dia-a-dia`,`#bonus`,`#conversas`,`#garantia`].includes(e)&&document.getElementById(e.slice(1))?.scrollIntoView({behavior:`instant`})},[]),(0,A.jsxs)(A.Fragment,{children:[(0,A.jsxs)(`main`,{children:[(0,A.jsx)(`section`,{className:`hero`,children:(0,A.jsxs)(`div`,{className:`content content--860 hero-flow`,children:[(0,A.jsxs)(`p`,{className:`hero-pill`,children:[(0,A.jsx)(`span`,{"aria-hidden":`true`}),k.name]}),(0,A.jsx)(`h1`,{children:(0,A.jsx)(Ke,{})}),(0,A.jsx)(`div`,{className:`hero-media`,children:(0,A.jsx)(qe,{})}),A.jsxs('p', {className: 'hero-sub', children: [
@@ -564,14 +573,14 @@ A.jsxs('p', {className: 'hero-revision-note', children: [
   children: A.jsxs('div', {className: 'content content--880 section-flow', children: [
     A.jsx(Ge, {children: 'Estudar pra GCM de Marituba não precisa ser um sofrimento.'}),
     A.jsx('div', {className: 'pain-grid', role: 'list', children: [
-      ['Matéria espalhada', we],
-      ['Prazos que confundem', ve],
-      ['Fórmulas que dão branco', ue],
-      ['Pegadinhas da banca', Ne],
-    ].map(([text, Icon]) => A.jsxs('div', {className: 'pain-chip', role: 'listitem', children: [
-      A.jsx(Icon, {size: 18, 'aria-hidden': true}),
+      ['prazos', 'Confunde o prazo da posse com o do exercício.', ve],
+      ['busca', 'Perde tempo procurando a lei certa de Marituba.', Ae],
+      ['contas', 'Entende a conta no exemplo, mas trava quando mudam os números.', ReviewCalculator],
+      ['enunciado', 'Sabia a matéria, mas errou por causa de um “exceto”.', Ne],
+    ].map(([topic, text, Icon]) => A.jsxs('div', {className: 'pain-chip', role: 'listitem', 'data-topic': topic, children: [
+      A.jsx('span', {className: 'challenge-icon', 'aria-hidden': true, children: A.jsx(Icon, {size: 19})}),
       A.jsx('span', {children: text})
-    ]}, text))}),
+    ]}, topic))}),
     A.jsx('p', {className: 'bridge', children: 'Dá pra organizar a revisão um assunto por vez. Nas folhas abaixo, veja como isso funciona na prática.'})
   ]})
 }),(0,A.jsx)(`section`,{className:`section section--tint gallery`,id:`previas`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{children:`Veja 3 mapas de cada disciplina`}),(0,A.jsx)(Je,{})]})}),(0,A.jsx)(SubjectCovers,{}),(0,A.jsx)(Ye,{}),(0,A.jsx)(Xe,{}),
