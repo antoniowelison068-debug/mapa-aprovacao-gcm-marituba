@@ -87,6 +87,7 @@ function Je({items = k.gallery, usage = false, covers = false}) {
   C.useEffect(() => {
     const rail = railRef.current;
     const preference = matchMedia('(prefers-reduced-motion: reduce)');
+    const mouseHover = matchMedia('(hover: hover) and (pointer: fine)');
     let frame = 0;
     let lastTime = 0;
     let position = 0;
@@ -102,14 +103,13 @@ function Je({items = k.gallery, usage = false, covers = false}) {
       lastScroll = rail.scrollLeft;
       position = lastScroll;
     };
-    const visibleThreshold = showsSamples ? .4 : 0;
     const visible = new IntersectionObserver(([entry]) => {
-      isVisible = entry.isIntersecting && entry.intersectionRatio >= visibleThreshold;
+      isVisible = entry.isIntersecting && (!showsSamples || firstView.current || entry.intersectionRatio >= .4);
       if (showsSamples && isVisible && !firstView.current) {
         firstView.current = true;
         waitUntil.current = Math.max(waitUntil.current, performance.now() + 1600);
       }
-    }, {threshold: visibleThreshold});
+    }, {threshold: showsSamples ? [0, .4] : 0});
     const size = new ResizeObserver(measure);
     visible.observe(stageRef.current);
     size.observe(rail);
@@ -121,8 +121,9 @@ function Je({items = k.gallery, usage = false, covers = false}) {
       const elapsed = Math.min(now - (lastTime || now), 50);
       lastTime = now;
       const cycle = cycleRef.current;
-      if (!cycle || !isVisible || document.hidden || preference.matches || paused || drag.current ||
-          now < waitUntil.current || rail.matches(':hover, :focus-within')) return;
+      if (!cycle || !isVisible || document.hidden || preference.matches || paused || drag.current?.moved ||
+          now < waitUntil.current || rail.matches(':focus-visible') ||
+          (mouseHover.matches && rail.matches(':hover'))) return;
       if (rail.scrollLeft !== lastScroll) position = rail.scrollLeft;
       const autoplaySpeed = covers ? -.033 : usage ? .043 : .033;
       position = cycle + ((position - cycle + elapsed * autoplaySpeed) % cycle + cycle) % cycle;
@@ -134,26 +135,35 @@ function Je({items = k.gallery, usage = false, covers = false}) {
   }, [items.length, paused, usage, covers, showsSamples]);
 
   function pointerDown(event) {
-    if (event.pointerType === 'mouse' && event.button !== 0) return;
-    const rail = event.currentTarget;
-    drag.current = { id: event.pointerId, start: event.clientX, left: rail.scrollLeft, mouse: event.pointerType === 'mouse', moved: false };
-    waitUntil.current = performance.now() + 1600;
+    if (!event.isPrimary || event.button !== 0) return;
+    drag.current = {id: event.pointerId, x: event.clientX, y: event.clientY, left: 0, moved: false};
   }
+
   function pointerMove(event) {
     const info = drag.current;
-    if (!info?.mouse || info.id !== event.pointerId) return;
-    const difference = event.clientX - info.start;
-    if (!info.moved && Math.abs(difference) < 6) return;
+    if (info?.id !== event.pointerId) return;
+    const dx = event.clientX - info.x;
+    const dy = event.clientY - info.y;
     const rail = event.currentTarget;
-    if (!info.moved) rail.setPointerCapture(event.pointerId);
-    info.moved = true;
+    if (!info.moved) {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) < 6) return;
+      if (Math.abs(dy) >= Math.abs(dx)) {
+        drag.current = null;
+        return;
+      }
+      info.left = rail.scrollLeft;
+      info.moved = true;
+      rail.setPointerCapture(event.pointerId);
+    }
     const cycle = cycleRef.current;
-    if (cycle) rail.scrollLeft = cycle + ((info.left - difference - cycle) % cycle + cycle) % cycle;
+    if (cycle) rail.scrollLeft = cycle + ((info.left - dx - cycle) % cycle + cycle) % cycle;
   }
-  function pointerEnd() {
-    if (!drag.current) return;
+
+  function pointerEnd(event) {
+    const info = drag.current;
+    if (info?.id !== event.pointerId) return;
     drag.current = null;
-    waitUntil.current = performance.now() + 1600;
+    if (info.moved) waitUntil.current = performance.now() + 180;
   }
 
   function card(item, key, copy, index) {
@@ -192,9 +202,11 @@ function Je({items = k.gallery, usage = false, covers = false}) {
     usage && navigationButton(-1),
     A.jsx('div', { className: 'rail rail--loop rail--seamless', ref: railRef, tabIndex: 0,
       'aria-label': covers ? 'Capas das cinco disciplinas' : usage ? 'Cenas de demonstração do material' : 'Páginas reais do material',
-      onScrollEnd: event => { if (!drag.current) syncPosition(event.currentTarget); },
+      onScrollEnd: event => { if (!drag.current?.moved) syncPosition(event.currentTarget); },
       onPointerDown: pointerDown, onPointerMove: pointerMove, onPointerUp: pointerEnd,
-      onPointerCancel: pointerEnd, onPointerLeave: () => { if (!drag.current?.moved) pointerEnd(); },
+      onPointerCancel: pointerEnd,
+      onLostPointerCapture: event => { if (event.target === event.currentTarget) pointerEnd(event); },
+      onPointerLeave: event => { if (!drag.current?.moved) pointerEnd(event); },
       onKeyDown: event => {
         if (event.target !== event.currentTarget || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
         event.preventDefault();
