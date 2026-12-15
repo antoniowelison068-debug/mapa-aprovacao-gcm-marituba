@@ -550,12 +550,12 @@ function SubjectCovers() {
   });
 }
 
-function Ze(){return(0,C.useEffect)(()=>{let e=window.location.hash;[`#pra-voce`,`#previas`,`#disciplinas`,`#comecar-revisao`,`#oferta`,`#como-funciona`,`#compare-formatos`,`#dia-a-dia`,`#bonus`,`#conversas`,`#garantia`].includes(e)&&document.getElementById(e.slice(1))?.scrollIntoView({behavior:`instant`})},[]),(0,A.jsxs)(A.Fragment,{children:[(0,A.jsxs)(`main`,{children:[(0,A.jsx)(`section`,{className:`hero`,children:(0,A.jsxs)(`div`,{className:`content content--860 hero-flow`,children:[(0,A.jsxs)(`p`,{className:`hero-pill`,children:[(0,A.jsx)(`span`,{"aria-hidden":`true`}),k.name]}),(0,A.jsx)(`h1`,{children:(0,A.jsx)(Ke,{})}),A.jsxs('p', {className: 'hero-sub', children: [
+function Ze(){return(0,C.useEffect)(()=>{let e=window.location.hash;[`#pra-voce`,`#previas`,`#disciplinas`,`#comecar-revisao`,`#oferta`,`#como-funciona`,`#compare-formatos`,`#dia-a-dia`,`#bonus`,`#conversas`,`#garantia`].includes(e)&&document.getElementById(e.slice(1))?.scrollIntoView({behavior:`instant`})},[]),(0,A.jsxs)(A.Fragment,{children:[(0,A.jsxs)(`main`,{children:[(0,A.jsx)(`section`,{className:`hero`,children:(0,A.jsxs)(`div`,{className:`content content--860 hero-flow`,children:[(0,A.jsxs)(`p`,{className:`hero-pill`,children:[(0,A.jsx)(`span`,{"aria-hidden":`true`}),k.name]}),(0,A.jsx)(`h1`,{children:(0,A.jsx)(Ke,{})}),(0,A.jsx)(`div`,{className:`hero-media`,children:(0,A.jsx)(qe,{})}),A.jsxs('p', {className: 'hero-sub', children: [
   A.jsx('strong', {children: k.hero.subtitle.maps}),
   k.hero.subtitle.action,
   A.jsx('strong', {children: k.hero.subtitle.subjects}),
   k.hero.subtitle.format
-]}),(0,A.jsx)(`div`,{className:`hero-media`,children:(0,A.jsx)(qe,{})}),(0,A.jsx)(We,{label:`VER OS MAPAS POR DENTRO`,href:`#previas`})]})}),A.jsx('section', {className: 'section pain', id: 'pra-voce',
+]}),(0,A.jsx)(We,{label:`VER OS MAPAS POR DENTRO`,href:`#previas`})]})}),A.jsx('section', {className: 'section pain', id: 'pra-voce',
   children: A.jsxs('div', {className: 'content content--880 section-flow', children: [
     A.jsx(Ge, {children: k.pain.title}),
     A.jsx('div', {className: 'pain-grid', role: 'list', children: k.pain.items.map((text, index) => {
