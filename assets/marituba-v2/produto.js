@@ -35,12 +35,12 @@ Error generating stack: `+e.message+`
   ['95', 'Informática', 'Excel: células, referências e funções'],
   ['93', 'Informática', 'Word: edição, formatação e estrutura']
 ],mechanism:{
-  title: 'Um mapa visual por tema, nas 5 matérias do edital',
+  title: 'Em cada mapa, você encontra…',
   features: [
-    ['Blocos ilustrados', 'Cores, desenhos e setas ajudam você a organizar as etapas e lembrar a ordem de cada uma.'],
-    ['Conceito-chave e ideia central', 'Encontre a regra principal em poucas linhas. No mapa de posse e exercício, veja de onde começa a contagem de cada prazo.'],
-    ['Pegadinha de prova', 'O quadro de alerta destaca detalhes fáceis de confundir, como contar o prazo do exercício a partir da posse.'],
-    ['Questão comentada e resumo para fixar', 'Tente resolver a questão, confira o porquê da resposta e guarde o essencial para a próxima revisão.']
+    ['Blocos ilustrados', 'Cores, desenhos e setas pra organizar as etapas e lembrar a ordem de cada uma.'],
+    ['Conceito-chave e ideia central', 'Encontre a regra principal em poucas linhas.'],
+    ['Pegadinha de prova', 'Um quadro destaca o detalhe que pode te confundir na hora de marcar a resposta.'],
+    ['Questão comentada e resumo pra fixar', 'Tente responder, confira o porquê da resposta e guarde o essencial pra próxima revisão.']
   ],
   close: 'Abra o tema de hoje e comece a revisar com o mapa pronto.'
 },comparison:{title:`No mapa, você entende a lei batendo o olho`,lead:`Arraste pro lado e veja a mesma regra no texto da lei e no mapa mental.`,sourceUrl:`https://marituba.pa.gov.br/site/lei-municipal-no-03698-de-06-de-abril-de-1998/`},scenes:[
