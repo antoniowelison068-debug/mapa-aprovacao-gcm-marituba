@@ -573,10 +573,10 @@ A.jsxs('p', {className: 'hero-revision-note', children: [
   children: A.jsxs('div', {className: 'content content--880 section-flow', children: [
     A.jsx(Ge, {children: 'Estudar pra GCM de Marituba não precisa ser um sofrimento.'}),
     A.jsx('div', {className: 'pain-grid', role: 'list', children: [
-      ['prazos', 'Confunde o prazo da posse com o do exercício.', ve],
-      ['busca', 'Perde tempo procurando a lei certa de Marituba.', Ae],
-      ['contas', 'Entende a conta no exemplo, mas trava quando mudam os números.', ReviewCalculator],
-      ['enunciado', 'Sabia a matéria, mas errou por causa de um “exceto”.', Ne],
+      ['prazos', 'Qual é o prazo pra tomar posse mesmo?', ve],
+      ['busca', 'Cadê a lei da Guarda de Marituba?', Ae],
+      ['contas', 'Mudaram os números e você travou na conta?', ReviewCalculator],
+      ['enunciado', 'Passou batido pelo “exceto” e marcou errado?', Ne],
     ].map(([topic, text, Icon]) => A.jsxs('div', {className: 'pain-chip', role: 'listitem', 'data-topic': topic, children: [
       A.jsx('span', {className: 'challenge-icon', 'aria-hidden': true, children: A.jsx(Icon, {size: 19})}),
       A.jsx('span', {children: text})
