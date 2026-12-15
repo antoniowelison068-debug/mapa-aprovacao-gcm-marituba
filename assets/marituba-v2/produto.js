@@ -560,7 +560,13 @@ A.jsxs('p', {className: 'hero-revision-note', children: [
   A.jsx('span', {className: 'hero-revision-portraits', role: 'img', 'aria-label': 'Retratos ilustrativos',
     children: [0, 1, 2].map(index => A.jsx('span', {'aria-hidden': true}, index))}),
   A.jsx('span', {children: 'Feito pra quem tá de olho na farda.'})
-]})]})}),A.jsx('section', {className: 'section pain', id: 'pra-voce',
+]})]})}),A.jsx('section', {className: 'section pain',
+  children: A.jsx('div', {className: 'content content--880', children: A.jsx(Ge, {
+    children: 'Estudar pra GCM de Marituba não precisa ser um sofrimento.',
+    lead: 'Dá pra organizar a revisão um assunto por vez. Nas folhas abaixo, veja como isso funciona na prática.'
+  })})
+}),(0,A.jsx)(`section`,{className:`section section--tint gallery`,id:`previas`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{children:`Veja 3 mapas de cada disciplina`}),(0,A.jsx)(Je,{})]})}),(0,A.jsx)(SubjectCovers,{}),(0,A.jsx)(Ye,{}),(0,A.jsx)(Xe,{}),
+A.jsx('section', {className: 'section pain', id: 'pra-voce',
   children: A.jsxs('div', {className: 'content content--880 section-flow', children: [
     A.jsx(Ge, {children: k.pain.title}),
     A.jsx('div', {className: 'pain-grid', role: 'list', children: k.pain.items.map((text, index) => {
@@ -571,7 +577,8 @@ A.jsxs('p', {className: 'hero-revision-note', children: [
       ]}, text);
     })})
   ]})
-}),(0,A.jsx)(`section`,{className:`section section--tint gallery`,id:`previas`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{children:`Veja 3 mapas de cada disciplina`}),(0,A.jsx)(Je,{})]})}),(0,A.jsx)(SubjectCovers,{}),(0,A.jsx)(Ye,{}),(0,A.jsx)(Xe,{}),(0,A.jsx)(`section`,{className:`section study`,id:`dia-a-dia`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{lead:`No ônibus, na pausa ou em casa. Revise no celular, no tablet, no notebook ou no papel.`,children:`Veja como usar os mapas no dia a dia`}),A.jsxs('div', {
+}),
+(0,A.jsx)(`section`,{className:`section study`,id:`dia-a-dia`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{lead:`No ônibus, na pausa ou em casa. Revise no celular, no tablet, no notebook ou no papel.`,children:`Veja como usar os mapas no dia a dia`}),A.jsxs('div', {
   className: 'study-gallery',
   children: [
     A.jsx(Je, {usage: true, items: k.scenes}),
