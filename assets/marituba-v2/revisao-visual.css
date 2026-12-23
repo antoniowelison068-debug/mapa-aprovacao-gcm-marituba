@@ -825,3 +825,80 @@
     font-size: .75rem;
   }
 }
+
+/* Paleta da página de vendas */
+:root {
+  --bg: #fff;
+  --tint: #eff5fb;
+  --ink: #0b1f3a;
+  --text: #253852;
+  --line: #dce5ef;
+  --yellow: #facc15;
+  --button-green: #087a42;
+  --button-green-hover: #066736;
+}
+
+.hero, .pain, .study, .bonuses, .purchase-safety, .faq {
+  background: var(--bg);
+}
+
+.hero-pill {
+  background: var(--tint);
+  border-color: var(--line);
+}
+
+.hero-pill > span { background: var(--yellow); }
+
+.hero h1 em {
+  color: var(--ink);
+  background: linear-gradient(transparent 76%, var(--yellow) 76%, var(--yellow) 94%, transparent 94%);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.gallery, .subject-covers, .delivery-examples, #como-funciona, #oferta, .access-steps {
+  background: var(--tint);
+}
+
+.gallery, .subject-covers { border-color: var(--line); }
+
+#previas .gallery-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 12px #0b1f3a12;
+}
+
+.receive .receive-media, .receive .receive-card,
+.purchase-safety .guarantee-card, .purchase-safety .safety-cards article,
+.access-steps .steps-grid article, .faq .faq-list details {
+  border-color: var(--line);
+}
+
+.bonuses .bonus-card {
+  background: var(--bg);
+  border-color: var(--line);
+  box-shadow: 0 8px 20px #0b1f3a12;
+}
+
+.bonuses .bonus-card-top {
+  background: var(--tint);
+  border: 1px solid var(--line);
+}
+
+.bonuses .new-bonus-number {
+  color: var(--ink);
+  background: var(--yellow);
+}
+
+#oferta .plan-card {
+  background: var(--bg);
+  border-color: var(--ink);
+  box-shadow: 0 14px 32px #0b1f3a15;
+}
+
+#oferta .plan-badge {
+  color: #fff;
+  background: var(--ink);
+}
+
+#oferta .offer-price-total { color: var(--ink); }
