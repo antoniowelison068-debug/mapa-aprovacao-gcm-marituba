@@ -883,3 +883,23 @@
 }
 
 #oferta .offer-price-total { color: var(--ink); }
+
+
+/* CLS: reserva altura suficiente para as duas mensagens alternadas da faixa da prova. */
+.exam-date {
+  min-height: 44px;
+  line-height: 1.4;
+}
+.exam-date-message,
+.exam-date-warning {
+  width: 100%;
+  max-width: 100%;
+  align-self: center;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 480px) {
+  .exam-date {
+    min-height: 52px;
+    padding-block: 7px;
+  }
+}
