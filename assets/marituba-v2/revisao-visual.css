@@ -718,34 +718,10 @@
   min-height: 62px;
   gap: 12px;
   padding: 10px 14px;
-  background: var(--challenge-surface);
-  border-color: var(--challenge-border);
+  background: #fff;
+  border-color: var(--line);
   font-size: .875rem;
   line-height: 1.38;
-}
-#desafios-da-revisao [data-topic="apostilas"] {
-  --challenge-surface: #fff5df;
-  --challenge-border: #ead7a6;
-  --challenge-icon: #79520d;
-  --challenge-icon-surface: #f8e8bc;
-}
-#desafios-da-revisao [data-topic="resumos"] {
-  --challenge-surface: #eef5ff;
-  --challenge-border: #cbdcf0;
-  --challenge-icon: #244a77;
-  --challenge-icon-surface: #dfeaf9;
-}
-#desafios-da-revisao [data-topic="memoria"] {
-  --challenge-surface: #ecf6ed;
-  --challenge-border: #c6dfca;
-  --challenge-icon: #235e3e;
-  --challenge-icon-surface: #d7eedc;
-}
-#desafios-da-revisao [data-topic="cursos"] {
-  --challenge-surface: #fdf0ef;
-  --challenge-border: #efd1ca;
-  --challenge-icon: #913b31;
-  --challenge-icon-surface: #f7ddd8;
 }
 #desafios-da-revisao .challenge-icon {
   display: grid;
@@ -754,9 +730,9 @@
   height: 34px;
   flex: none;
   border-radius: 9px;
-  background: var(--challenge-icon-surface);
+  background: var(--tint);
 }
-#desafios-da-revisao .challenge-icon svg { color: var(--challenge-icon); }
+#desafios-da-revisao .challenge-icon svg { color: var(--ink); }
 #pra-voce .pain-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #pra-voce .pain-chip { font-size: clamp(.875rem, 2.4vw, 1rem); line-height: 1.4; }
 
