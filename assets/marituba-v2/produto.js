@@ -65,13 +65,11 @@ function sampleImage(number) {
 }
 
 function Je({items = k.gallery, usage = false, covers = false}) {
-  const showsSamples = !usage && !covers;
   const railRef = C.useRef(null);
   const stageRef = C.useRef(null);
   const drag = C.useRef(null);
   const waitUntil = C.useRef(0);
   const cycleRef = C.useRef(0);
-  const firstView = C.useRef(false);
   const [paused, setPaused] = C.useState(false);
 
   function syncPosition(rail) {
@@ -108,12 +106,8 @@ function Je({items = k.gallery, usage = false, covers = false}) {
       position = lastScroll;
     };
     const visible = new IntersectionObserver(([entry]) => {
-      isVisible = entry.isIntersecting && (!showsSamples || firstView.current || entry.intersectionRatio >= .4);
-      if (showsSamples && isVisible && !firstView.current) {
-        firstView.current = true;
-        waitUntil.current = Math.max(waitUntil.current, performance.now() + 1600);
-      }
-    }, {threshold: showsSamples ? [0, .4] : 0});
+      isVisible = entry.isIntersecting;
+    });
     const size = new ResizeObserver(measure);
     visible.observe(stageRef.current);
     size.observe(rail);
@@ -136,7 +130,7 @@ function Je({items = k.gallery, usage = false, covers = false}) {
     }
     frame = requestAnimationFrame(tick);
     return () => { visible.disconnect(); size.disconnect(); cancelAnimationFrame(frame); };
-  }, [items.length, paused, usage, covers, showsSamples]);
+  }, [items.length, paused, usage, covers]);
 
   function pointerDown(event) {
     if (!event.isPrimary || event.button !== 0) return;
