@@ -36,11 +36,12 @@ fbq('track', 'PageView');
 <!-- UTMify Pixel -->
 <script>window.pixelId = "6b10cbf5e0e2cedb5d1eba8c";</script>
 <script src="https://cdn.utmify.com.br/scripts/pixel/pixel.js" async defer></script>
-<style>
-.new-compare-sheet input[type="range"]{pointer-events:auto;opacity:0;position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize}
-[data-carousel] .rail{-webkit-overflow-scrolling:touch}
-.map-rail-controls button{font-size:1.8rem;line-height:1}
-</style></head>
+  <style>
+    #page-content:not(:empty) + #initial-content { display: none; }
+    #initial-content .rail { touch-action: auto; }
+    #initial-content #previas { min-height: 100vh; min-height: 100svh; }
+  </style>
+</head>
   <body>
     <noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1385571756850482&amp;ev=PageView&amp;noscript=1"></noscript>
     <div class="exam-date">
@@ -60,245 +61,60 @@ fbq('track', 'PageView');
           <p class="hero-revision-note"><span class="hero-revision-portraits" role="img" aria-label="Retratos ilustrativos"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></span><span>Feito pra quem tá de olho na farda.</span></p>
         </div>
       </section>
-      
-      <section class="section pain" id="desafios-da-revisao">
-        <div class="content content--880 section-flow">
-          <header class="section-title"><h2>Estudar pra GCM de Marituba não precisa ser um sofrimento.</h2></header>
+      <div id="page-content"></div>
+      <div id="initial-content">
+        <section class="section pain" id="desafios-da-revisao"><div class="content content--880 section-flow"><header class="section-title"><h2>Estudar pra GCM de Marituba não precisa ser um sofrimento.</h2></header>
           <div class="pain-grid" role="list">
-            <div class="pain-chip" role="listitem" data-topic="apostilas"><span class="challenge-icon" aria-hidden="true">▤</span><span>Apostilas sem fim.</span></div>
-            <div class="pain-chip" role="listitem" data-topic="resumos"><span class="challenge-icon" aria-hidden="true">✎</span><span>Resumos à mão.</span></div>
-            <div class="pain-chip" role="listitem" data-topic="memoria"><span class="challenge-icon" aria-hidden="true">✧</span><span>Lê e esquece em 24h.</span></div>
-            <div class="pain-chip" role="listitem" data-topic="cursos"><span class="challenge-icon" aria-hidden="true">▣</span><span>Cursinhos caros</span></div>
-          </div>
-          <p class="bridge">Quem de fato é aprovado estuda em um <strong>formato já validado, que o cérebro guarda de verdade</strong>.</p>
-        </div>
-      </section>
-
-      <section class="section section--tint gallery" id="previas">
-        <div class="content content--1180 section-flow">
-          <header class="section-title"><h2>Veja 3 mapas de cada disciplina</h2></header>
-          <div class="rail-stage gallery-rail" data-carousel>
-            <div class="rail" tabindex="0" aria-label="Páginas reais do material"><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-10.webp" alt="Legislação: Atribuições e estrutura da Guarda" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-17.webp" alt="Legislação: Competência geral e específica" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-01.webp" alt="Legislação: Nomeação, posse e exercício" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-25.webp" alt="Conhecimentos Específicos: Segurança pública e meio ambiente" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-48.webp" alt="Conhecimentos Específicos: Flagrante, preventiva e temporária" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-40.webp" alt="Conhecimentos Específicos: Erro de tipo e erro de proibição" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-57.webp" alt="Língua Portuguesa: Compreensão e interpretação" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-64.webp" alt="Língua Portuguesa: Classes variáveis" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-58.webp" alt="Língua Portuguesa: Semântica, homônimos e parônimos" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-74.webp" alt="Matemática e Raciocínio Lógico: Regra de três simples e composta" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-75.webp" alt="Matemática e Raciocínio Lógico: Porcentagem e variações" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-78.webp" alt="Matemática e Raciocínio Lógico: Média, mediana e moda" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-92.webp" alt="Informática: Atalhos, pesquisa e propriedades" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-95.webp" alt="Informática: Excel: células, referências e funções" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure><figure class="gallery-card"><img src="/assets/marituba-v2/amostras/folha-93.webp" alt="Informática: Word: edição, formatação e estrutura" width="700" height="990" loading="lazy" decoding="async" draggable="false"></figure></div>
-            <div class="map-rail-controls"><button type="button" data-carousel-prev aria-label="Ver mapas anteriores">‹</button><span class="rail-pause" aria-hidden="true">Deslize para ver</span><button type="button" data-carousel-next aria-label="Ver próximos mapas">›</button></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section subject-covers" id="disciplinas">
-        <div class="content content--1180 section-flow">
-          <header class="section-title"><h2>As 5 disciplinas do edital</h2><p>Encontre os mapas organizados por matéria no PDF.</p></header>
-          <div class="rail-stage gallery-rail" data-carousel>
-            <div class="rail" tabindex="0" aria-label="Capas das cinco disciplinas"><figure class="gallery-card subject-cover"><img src="/assets/marituba-v2/disciplinas/portugues.webp" alt="Capa de Língua Portuguesa" width="700" height="990" loading="lazy" decoding="async"></figure><figure class="gallery-card subject-cover"><img src="/assets/marituba-v2/disciplinas/matematica.webp" alt="Capa de Matemática e Raciocínio Lógico" width="700" height="990" loading="lazy" decoding="async"></figure><figure class="gallery-card subject-cover"><img src="/assets/marituba-v2/disciplinas/informatica.webp" alt="Capa de Informática" width="700" height="990" loading="lazy" decoding="async"></figure><figure class="gallery-card subject-cover"><img src="/assets/marituba-v2/disciplinas/legislacao.webp" alt="Capa de Legislação" width="700" height="990" loading="lazy" decoding="async"></figure><figure class="gallery-card subject-cover"><img src="/assets/marituba-v2/disciplinas/conhecimentos-especificos.webp" alt="Capa de Conhecimentos Específicos" width="700" height="990" loading="lazy" decoding="async"></figure></div>
-            <div class="map-rail-controls"><button type="button" data-carousel-prev aria-label="Ver capas anteriores">‹</button><span class="rail-pause" aria-hidden="true">Deslize para ver</span><button type="button" data-carousel-next aria-label="Ver próximas capas">›</button></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section mechanism" id="como-funciona">
-        <div class="content content--1040 section-flow">
-          <header class="section-title"><h2>Em cada mapa, você encontra…</h2></header>
-          <div class="mechanism-grid map-feature-grid">
-            <article><span class="mechanism-icon" aria-hidden="true">▤</span><h3>Blocos ilustrados</h3><p>Cores, desenhos e setas pra organizar as etapas e lembrar a ordem de cada uma.</p></article>
-            <article><span class="mechanism-icon" aria-hidden="true">◆</span><h3>Conceito-chave e ideia central</h3><p>Encontre a regra principal em poucas linhas.</p></article>
-            <article><span class="mechanism-icon" aria-hidden="true">!</span><h3>Pegadinha de prova</h3><p>Um quadro destaca o detalhe que pode te confundir na hora de marcar a resposta.</p></article>
-            <article><span class="mechanism-icon" aria-hidden="true">✓</span><h3>Questão comentada e resumo pra fixar</h3><p>Tente responder, confira o porquê da resposta e guarde o essencial pra próxima revisão.</p></article>
-          </div>
-          <p class="mechanism-close">Abra o tema de hoje e comece a revisar com o mapa pronto.</p>
-          <a class="btn mechanism-cta" href="#oferta">QUERO O MAPA DA APROVAÇÃO <span aria-hidden="true">→</span></a>
-        </div>
-      </section>
-
-      <section class="section section--tint map-comparison" id="compare-formatos">
-        <div class="content content--780 section-flow">
-          <header class="section-title"><h2>No mapa, você entende a lei batendo o olho</h2><p>Arraste pro lado e veja a mesma regra no texto da lei e no mapa mental.</p></header>
-          <figure class="new-compare">
-            <div class="new-compare-sheet" style="--compare-position:48%">
-              <img class="new-compare-map" src="/assets/marituba-v2/produto-1d93bcdc7fc5c8.webp" alt="Folha 01 com o mapa de nomeação, posse e exercício" width="820" height="1160" loading="lazy" draggable="false">
-              <div class="new-law-page">
-                <p class="new-law-kicker">REGIME JURÍDICO DOS SERVIDORES DE MARITUBA</p><h3>Da posse e do exercício</h3><p class="new-law-sub">Lei Municipal nº 036/1998 · arts. 17 a 19</p>
-                <div class="new-law-article"><h4>Art. 17 — Posse</h4><p>Na posse, a pessoa aceita expressamente os deveres, as atribuições e as responsabilidades do cargo. Essa aceitação fica formalizada em termo assinado pela pessoa empossada e pela autoridade competente.</p><p>§ 1º A posse deve ocorrer em até 30 dias improrrogáveis, a partir da publicação do ato de provimento no órgão oficial do Município.</p><p>§ 2º A posse se aplica aos cargos providos por nomeação ou ascensão.</p><p>§ 3º No ato, o servidor entrega a declaração de seu patrimônio e declara que não exerce outro cargo, emprego ou função pública, salvo as exceções previstas em lei.</p></div>
-                <div class="new-law-article"><h4>Art. 18 — Inspeção médica</h4><p>A posse exige inspeção médica oficial prévia.</p><p>Parágrafo único. Só pode tomar posse quem for considerado física e mentalmente apto a exercer o cargo.</p></div>
-                <div class="new-law-article"><h4>Art. 19 — Exercício</h4><p>O exercício começa quando o servidor passa a desempenhar as atribuições do cargo.</p><p>§ 1º O servidor tem 3 dias improrrogáveis, contados da posse, para entrar em exercício.</p><p>§ 2º Se os prazos de posse e exercício não forem observados, o ato de provimento será tornado sem efeito.</p><p>§ 3º Cabe à autoridade competente do órgão ou da entidade de destino dar exercício ao servidor.</p></div>
-              </div>
-              <div class="new-compare-labels"><span>Lei em texto corrido</span><span>Mapa visual</span></div>
-              <span class="new-compare-divider" aria-hidden="true"><span>↔</span></span>
-              <input type="range" min="0" max="100" step="1" value="48" aria-label="Comparar a lei em texto corrido com o mapa visual">
-            </div>
-            <figcaption class="comparison-source">Texto de estudo baseado nos arts. 17 a 19 da Lei Municipal nº 036/1998.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section pain" id="pra-voce">
-        <div class="content content--880 section-flow">
-          <header class="section-title"><h2>Esse material é pra você que…</h2></header>
-          <div class="pain-grid" role="list">
-            <div class="pain-chip" role="listitem"><span class="challenge-icon" aria-hidden="true">✓</span><span>Trabalha o dia todo e estuda no tempo que sobra.</span></div>
-            <div class="pain-chip" role="listitem"><span class="challenge-icon" aria-hidden="true">✓</span><span>Lê o mesmo parágrafo três vezes e ainda pensa: “Tá, mas o que isso quer dizer?”</span></div>
-            <div class="pain-chip" role="listitem"><span class="challenge-icon" aria-hidden="true">✓</span><span>Já estudou a matéria e quer revisar sem ter que reler tudo.</span></div>
-            <div class="pain-chip" role="listitem"><span class="challenge-icon" aria-hidden="true">✓</span><span>Fica entre duas alternativas e quer entender qual detalhe muda a resposta.</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section study" id="dia-a-dia">
-        <div class="content content--1180 section-flow">
-          <header class="section-title"><h2>Veja como usar os mapas no dia a dia</h2><p>No ônibus, na pausa ou em casa. Revise no celular, no tablet, no notebook ou no papel.</p></header>
-          <div class="study-gallery">
-            <div class="rail-stage gallery-rail study-rail" data-carousel><div class="rail" tabindex="0" aria-label="Cenas de demonstração do material"><figure class="gallery-card study-card"><img src="/assets/marituba-v2/rotina-onibus.webp" alt="Passageiro revisando um mapa de Legislação no celular a caminho do trabalho." width="640" height="800" loading="lazy" decoding="async"><figcaption>No ônibus</figcaption></figure><figure class="gallery-card study-card"><img src="/assets/marituba-v2/rotina-apostila.webp" alt="Apostila encadernada e folha de Legislação impressa ao lado de um caderno de anotações." width="640" height="800" loading="lazy" decoding="async"><figcaption>No papel</figcaption></figure><figure class="gallery-card study-card"><img src="/assets/marituba-v2/rotina-tablet.webp" alt="Pessoa anotando enquanto consulta um mapa de Língua Portuguesa no tablet." width="640" height="800" loading="lazy" decoding="async"><figcaption>No tablet</figcaption></figure><figure class="gallery-card study-card"><img src="/assets/marituba-v2/rotina-notebook.webp" alt="Pessoa revisando um mapa de Informática no notebook ao fim do dia." width="640" height="800" loading="lazy" decoding="async"><figcaption>No notebook</figcaption></figure></div><div class="map-rail-controls"><button type="button" data-carousel-prev aria-label="Ver cenas anteriores">‹</button><span class="rail-pause" aria-hidden="true">Deslize para ver</span><button type="button" data-carousel-next aria-label="Ver próximas cenas">›</button></div></div>
-            <p class="study-note">Cenas ilustrativas com as páginas reais do material. Não é depoimento de alunos.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--tint receive">
-        <div class="content content--1000 section-flow">
-          <header class="section-title"><h2>As 5 disciplinas da GCM em um só material</h2></header>
-          <div class="receive-media"><img class="new-pack-image" src="/assets/marituba-v2/mockup-colecao.webp" alt="Capa do Mapa da Aprovação GCM Marituba, amostras reais e quatro bônus" width="1200" height="884" loading="lazy" decoding="async"></div>
-          <article class="receive-card"><p class="access-badge">100 mapas visuais + 4 bônus</p><h3>Mapa da Aprovação GCM Marituba</h3><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Localize 100 temas pelo sumário numerado.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Alterne entre as cinco disciplinas sem trocar de arquivo.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Consulte exemplos sobre a legislação de Marituba.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Retome a ideia central com explicações ilustradas.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Tente uma questão no contexto de cada tema apresentado.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Compare sua resposta com o comentário.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Identifique o detalhe destacado na pegadinha.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Leia o PDF no celular ou imprima as folhas em A4.</span></li></ul></article>
-        </div>
-      </section>
-
-      <section class="section bonuses" id="bonus">
-        <div class="content content--980 section-flow">
-          <div class="bonus-intro"><p>BÔNUS INCLUSOS</p><h2>Leve 4 bônus para completar sua revisão</h2><span>Incluídos no pacote <strong>sem custo adicional</strong></span></div>
-          <div class="bonus-grid"><article class="bonus-card"><div class="bonus-card-top"><span class="new-bonus-number">BÔNUS 01</span><img src="/assets/marituba-v2/mockup-bonus-1.webp" alt="Capa do bônus: 6 simulados no estilo da banca CETAP" width="1200" height="647" loading="lazy" decoding="async"></div><div class="bonus-card-body"><h3>6 simulados no estilo da banca CETAP</h3><p>Reserve um tempo para responder às questões e anote quais temas precisa reforçar.</p><p class="bonus-value"><s>R$ 47,90</s><strong>GRÁTIS HOJE</strong></p></div></article><article class="bonus-card"><div class="bonus-card-top"><span class="new-bonus-number">BÔNUS 02</span><img src="/assets/marituba-v2/mockup-bonus-2.webp" alt="Capa do bônus: Caderno de Erros e Pegadinhas" width="1200" height="647" loading="lazy" decoding="async"></div><div class="bonus-card-body"><h3>Caderno de Erros e Pegadinhas</h3><p>Use o caderno para retomar os erros e os detalhes que costumam mudar uma resposta.</p><p class="bonus-value"><s>R$ 27,90</s><strong>GRÁTIS HOJE</strong></p></div></article><article class="bonus-card"><div class="bonus-card-top"><span class="new-bonus-number">BÔNUS 03</span><img src="/assets/marituba-v2/mockup-bonus-3.webp" alt="Capa do bônus: Roteiro de Estudos de 30 Dias" width="1200" height="647" loading="lazy" decoding="async"></div><div class="bonus-card-body"><h3>Roteiro de Estudos de 30 Dias</h3><p>Organize a sequência de estudo e acompanhe o que já revisou ao longo dos 30 dias.</p><p class="bonus-value"><s>R$ 27,90</s><strong>GRÁTIS HOJE</strong></p></div></article><article class="bonus-card"><div class="bonus-card-top"><span class="new-bonus-number">BÔNUS 04</span><img src="/assets/marituba-v2/mockup-bonus-4.webp" alt="Capa do bônus: 500 Questões Comentadas" width="1200" height="647" loading="lazy" decoding="async"></div><div class="bonus-card-body"><h3>500 Questões Comentadas</h3><p>Resolva as questões, confira os comentários e volte aos temas em que você errou.</p><p class="bonus-value"><s>R$ 27,90</s><strong>GRÁTIS HOJE</strong></p></div></article></div>
-        </div>
-      </section>
-
-      <section class="section delivery-examples" id="conversas">
-        <div class="content content--1040 section-flow">
-          <header class="section-title"><h2>Transforme seus mapas em uma apostila de revisão</h2><p>Receba o PDF por e-mail, imprima as folhas que quiser e organize sua apostila por disciplina.</p></header>
-          <div class="rail-stage gallery-rail" data-carousel><div class="rail" tabindex="0" aria-label="Exemplos de entrega e uso do material"><figure class="gallery-card study-card"><img src="/assets/marituba-v2/conversa-01.webp" alt="Print sobre receber o material por e-mail e imprimir em casa." width="640" height="1138" loading="lazy" decoding="async"><figcaption>Entrega por e-mail</figcaption></figure><figure class="gallery-card study-card"><img src="/assets/marituba-v2/conversa-02.webp" alt="Print com uma folha de Informática impressa." width="640" height="1138" loading="lazy" decoding="async"><figcaption>Revisão no papel</figcaption></figure><figure class="gallery-card study-card"><img src="/assets/marituba-v2/conversa-04.webp" alt="Print com a capa do Mapa impressa." width="640" height="1138" loading="lazy" decoding="async"><figcaption>Impressão da capa</figcaption></figure><figure class="gallery-card study-card"><img src="/assets/marituba-v2/conversa-thais.webp" alt="Conversa no WhatsApp em que Thais Silva conta que recebeu o material e começou a estudar." width="640" height="1138" loading="lazy" decoding="async"><figcaption>Depoimento de Thais Silva</figcaption></figure></div><div class="map-rail-controls"><button type="button" data-carousel-prev aria-label="Ver exemplos anteriores">‹</button><span class="rail-pause" aria-hidden="true">Deslize para ver</span><button type="button" data-carousel-next aria-label="Ver próximos exemplos">›</button></div></div>
-        </div>
-      </section>
-
-      <section class="section mid-pitch" id="comecar-revisao">
-        <div class="content content--1040 mid-pitch-grid">
-          <div class="mid-pitch-media review-mockup-media">
-            <div class="review-mockup" role="img" aria-label="Mockup do Mapa da Aprovação encadernado, com folhas reais e uma amostra aberta no celular.">
-              <img class="review-sheet review-sheet--1" src="/assets/marituba-v2/produto-42e0b9f6b65c18.webp" alt="" width="700" height="990" loading="lazy">
-              <img class="review-sheet review-sheet--2" src="/assets/marituba-v2/produto-1d93bcdc7fc5c8.webp" alt="" width="700" height="990" loading="lazy">
-              <img class="review-sheet review-sheet--3" src="/assets/marituba-v2/produto-24e78e8af34c15.webp" alt="" width="700" height="990" loading="lazy">
-              <div class="review-book"><img class="review-book-cover" src="/assets/marituba-v2/produto-d2642905d72eba.webp" alt="" width="700" height="990" loading="lazy"><div class="review-binding" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
-              <div class="review-phone"><img class="review-screen" src="/assets/marituba-v2/produto-e7881f10e2a1f9.webp" alt="" width="700" height="990" loading="lazy"></div>
-            </div>
-          </div>
-          <div class="mid-pitch-copy"><h2>Quando fevereiro chegar, você vai querer já ter começado.</h2><p>Quer vestir a farda da Guarda de Marituba e buscar uma vida mais estável? Comece hoje pelo assunto que mais te trava. Um mapa por vez.</p><a class="btn" href="#oferta">QUERO COMEÇAR MINHA REVISÃO <span aria-hidden="true">→</span></a></div>
-        </div>
-      </section>
-
-      <section class="section offer" id="oferta">
-        <div class="content content--720 section-flow">
-          <header class="section-title"><h2>Tudo o que será liberado para você hoje</h2></header>
-          <article class="plan-card" id="checkout">
-            <p class="plan-badge">100 mapas visuais + 4 bônus</p><h3>Pacote completo</h3>
-            <div class="plan-mockup"><img class="new-pack-image" src="/assets/marituba-v2/mockup-oferta.webp" alt="Pacote completo Mapa da Aprovação GCM Marituba e bônus" width="1200" height="884" loading="lazy"></div>
-            <ul class="plan-items">
-              <li><span class="offer-item-icon" aria-hidden="true">✓</span><span>100 mapas visuais das 5 disciplinas do edital</span></li>
-              <li><span class="offer-item-icon" aria-hidden="true">✓</span><span>Legislação de Marituba organizada por tema</span></li>
-              <li><span class="offer-item-icon" aria-hidden="true">✓</span><span>Questões e pegadinhas comentadas</span></li>
-              <li><span class="offer-item-icon" aria-hidden="true">✓</span><span>Consulta no celular, tablet ou computador</span></li>
-              <li><span class="offer-item-icon" aria-hidden="true">✓</span><span>Folhas em tamanho A4 para imprimir e anotar</span></li>
-            </ul>
-            <ul class="plan-bonus-list" aria-label="Bônus">
-              <li><span class="offer-bonus-icon" aria-hidden="true">🎁</span><span><strong>Bônus 1</strong> · 6 simulados no estilo da banca CETAP</span></li>
-              <li><span class="offer-bonus-icon" aria-hidden="true">🎁</span><span><strong>Bônus 2</strong> · Caderno de Erros e Pegadinhas</span></li>
-              <li><span class="offer-bonus-icon" aria-hidden="true">🎁</span><span><strong>Bônus 3</strong> · Roteiro de Estudos de 30 Dias</span></li>
-              <li><span class="offer-bonus-icon" aria-hidden="true">🎁</span><span><strong>Bônus 4</strong> · 500 Questões Comentadas</span></li>
-            </ul>
-            <div class="price offer-price"><p class="offer-price-reference">De <s>R$ 127,90</s> por:</p><strong class="offer-price-total">R$ 29,90</strong><span class="offer-price-condition">à vista, ou em até 6x de R$ 5,79</span></div>
-            <a class="btn" href="https://pay.cakto.com.br/n6xyk5x" target="_blank" rel="noopener noreferrer">QUERO O PACOTE COMPLETO <span aria-hidden="true">→</span></a>
-            <div class="offer-access"><span><strong>⚡</strong> Acesso imediato</span><span>Pix ou cartão</span></div>
-            <ul class="offer-assurances"><li><span aria-hidden="true">✓</span><span>Compra</span><strong>segura</strong></li><li><span aria-hidden="true">✓</span><span>Satisfação</span><strong>garantida</strong></li><li><span aria-hidden="true">▣</span><span>Privacidade</span><strong>protegida</strong></li></ul>
-          </article>
-          <div class="offer-delivery"><p>Pagamento único. Sem mensalidade e sem assinatura.</p><p>Você recebe tudo na hora, direto no seu e-mail.</p></div>
-        </div>
-      </section>
-
-      <section class="section purchase-safety" id="garantia">
-        <div class="content content--1000 safety-layout">
-          <article class="guarantee-card"><img class="guarantee-seal" src="/assets/marituba-v2/selo-garantia.webp" alt="Selo de garantia incondicional de 7 dias" width="340" height="227" loading="lazy"><h2>Garantia de 7 dias</h2><p>Você tem 7 dias de garantia após a compra.</p></article>
-          <div class="safety-cards">
-            <article><span aria-hidden="true">✉</span><div><h3>Entrega no seu e-mail</h3><p>Você recebe o material no e-mail informado na compra.</p></div></article>
-            <article><span aria-hidden="true">▤</span><div><h3>Escolha como revisar</h3><p>Consulte o PDF no celular ou imprima as páginas de que precisa.</p></div></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--tint access-steps">
-        <div class="content content--980 section-flow">
-          <header class="section-title"><h2>Como você recebe e usa o material</h2></header>
-          <div class="steps-grid">
-            <article><span>1</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg><h3>Faça a compra</h3><p>Informe o e-mail em que quer receber o material.</p></article>
-            <article><span>2</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="m7 9 2 2 5-5M7 16h10"/></svg><h3>Confira o e-mail</h3><p>Abra a mensagem com o acesso ao material.</p></article>
-            <article><span>3</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 3h16v18H4z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><h3>Comece pelo sumário</h3><p>Escolha a matéria e abra o mapa do assunto.</p></article>
-          </div>
-          <a class="btn" href="#oferta">QUERO O MAPA DA APROVAÇÃO <span aria-hidden="true">→</span></a>
-        </div>
-      </section>
-
-      <section class="section faq">
-        <div class="content content--780 section-flow">
-          <header class="section-title"><h2>Perguntas frequentes</h2></header>
-          <div class="faq-list">
-            <details><summary>Quais são as cinco disciplinas?</summary><p>Legislação, Conhecimentos Específicos, Língua Portuguesa, Matemática e Raciocínio Lógico e Informática.</p></details>
-            <details><summary>O que vem no pacote?</summary><p>O PDF com 100 mapas visuais, 6 simulados no estilo da banca CETAP, o Caderno de Erros e Pegadinhas, o Roteiro de Estudos de 30 Dias e as 500 Questões Comentadas.</p></details>
-            <details><summary>Posso estudar pelo celular ou imprimir?</summary><p>Sim. O material principal vem em PDF, com páginas em tamanho A4. Você pode abri-lo no celular ou imprimir as páginas que quiser.</p></details>
-            <details><summary>O material prepara para qual etapa?</summary><p>O foco é a revisão das disciplinas da prova objetiva da Guarda Civil Municipal de Marituba, no Pará.</p></details>
-            <details><summary>Como recebo o material?</summary><p>O material é enviado ao e-mail informado na compra.</p></details>
-            <details><summary>Quanto custa e qual é a garantia?</summary><p>O pacote custa R$ 29,90. Você tem 7 dias de garantia após a compra.</p></details>
-          </div>
-        </div>
-      </section>
-
-      <section class="closing"><div class="content content--780 closing-inner"><h2>Comece sua preparação para a <em>GCM de Marituba</em> hoje.</h2><a class="btn" href="#oferta">QUERO O MAPA DA APROVAÇÃO <span aria-hidden="true">→</span></a><small>Material digital, entregue por e-mail.</small></div></section>
+            <div class="pain-chip" role="listitem" data-topic="apostilas"><span class="challenge-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg></span><span>Apostilas sem fim.</span></div>
+            <div class="pain-chip" role="listitem" data-topic="resumos"><span class="challenge-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pencil" aria-hidden="true"><path d="M15 5l4 4M4 20l4.5-1 11-11a2.8 2.8 0 0 0-4-4l-11 11L4 20z"></path></svg></span><span>Resumos à mão.</span></div>
+            <div class="pain-chip" role="listitem" data-topic="memoria"><span class="challenge-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-brain" aria-hidden="true"><path d="M12 18V5"></path><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"></path><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294"></path><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77"></path><path d="M18 18a4 4 0 0 0 2-7.465"></path><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517"></path><path d="M6 18a4 4 0 0 1-2-7.465"></path><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"></path></svg></span><span>Lê e esquece em 24h.</span></div>
+            <div class="pain-chip" role="listitem" data-topic="cursos"><span class="challenge-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-credit-card" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line><path d="M6 14h2"></path></svg></span><span>Cursinhos caros</span></div></div><p class="bridge">Quem de fato é aprovado estuda em um <strong>formato já validado, que o cérebro guarda de verdade</strong>.</p></div></section>
+        <section class="section section--tint gallery" id="previas"><div class="content content--1180 section-flow"><header class="section-title"><h2>Veja 3 mapas de cada disciplina</h2></header><div class="rail-stage gallery-rail"><div class="rail" tabindex="0" aria-label="Páginas reais do material">
+              <figure class="gallery-card"><img alt="Legislação: Atribuições e estrutura da Guarda" width="700" height="990" loading="lazy" fetchpriority="low" decoding="async" draggable="false" src="/assets/marituba-v2/amostras/folha-10.webp"></figure>
+              <figure class="gallery-card"><img alt="Legislação: Competência geral e específica" width="700" height="990" loading="lazy" fetchpriority="low" decoding="async" draggable="false" src="/assets/marituba-v2/amostras/folha-17.webp"></figure>
+              <figure class="gallery-card"><img alt="Legislação: Nomeação, posse e exercício" width="700" height="990" loading="lazy" fetchpriority="low" decoding="async" draggable="false" src="/assets/marituba-v2/amostras/folha-01.webp"></figure>
+            </div></div></div></section>
+      </div>
     </main>
-    <footer class="footer"><div class="footer-inner"><p>Mapa da Aprovação GCM Marituba</p><p class="footer-legal">Material de estudo independente, sem vínculo com a Prefeitura de Marituba ou a banca CETAP.</p></div></footer>
+    <div id="root"></div>
     <script>
-(() => {
-  const bar = document.querySelector('.exam-date');
-  const warning = bar?.querySelector('.exam-date-warning');
-  const dateLink = bar?.querySelector('a');
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let timer;
-  function schedule() {
-    clearInterval(timer);
-    if (reducedMotion.matches || !warning) return;
-    timer = setInterval(() => {
-      if (!document.hidden && document.activeElement !== dateLink) bar.classList.toggle('is-warning');
-    }, 3000);
-  }
-  function applyMotionPreference() {
-    if (!bar || !warning) return;
-    warning.hidden = reducedMotion.matches;
-    if (reducedMotion.matches) bar.classList.remove('is-warning');
-    schedule();
-  }
-  reducedMotion.addEventListener?.('change', applyMotionPreference);
-  applyMotionPreference();
+      (() => {
+        const pageContent = document.getElementById('page-content');
+        const initialContent = document.getElementById('initial-content');
+        const initialContentObserver = new MutationObserver(() => {
+          if (!pageContent.firstElementChild) return;
+          initialContent.remove();
+          initialContentObserver.disconnect();
+        });
+        initialContentObserver.observe(pageContent, { childList: true });
 
-  document.querySelectorAll('[data-carousel]').forEach((carousel) => {
-    const rail = carousel.querySelector('.rail');
-    if (!rail) return;
-    const step = () => {
-      const card = rail.querySelector('.gallery-card');
-      if (!card) return rail.clientWidth * 0.8;
-      const style = getComputedStyle(rail);
-      return card.getBoundingClientRect().width + (parseFloat(style.columnGap || style.gap) || 0);
-    };
-    carousel.querySelector('[data-carousel-prev]')?.addEventListener('click', () => rail.scrollBy({left: -step(), behavior: reducedMotion.matches ? 'auto' : 'smooth'}));
-    carousel.querySelector('[data-carousel-next]')?.addEventListener('click', () => rail.scrollBy({left: step(), behavior: reducedMotion.matches ? 'auto' : 'smooth'}));
-  });
+        const bar = document.querySelector('.exam-date');
+        const warning = bar.querySelector('.exam-date-warning');
+        const dateLink = bar.querySelector('a');
+        const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+        let timer;
 
-  document.querySelectorAll('.new-compare-sheet').forEach((sheet) => {
-    const range = sheet.querySelector('input[type="range"]');
-    if (!range) return;
-    const update = () => sheet.style.setProperty('--compare-position', range.value + '%');
-    range.addEventListener('input', update);
-    update();
-  });
-})();
-</script>
+        function schedule() {
+          clearInterval(timer);
+          if (reducedMotion.matches) return;
+          timer = setInterval(() => {
+            if (!document.hidden && document.activeElement !== dateLink) {
+              bar.classList.toggle('is-warning');
+            }
+          }, 3000);
+        }
+
+        function applyMotionPreference() {
+          warning.hidden = reducedMotion.matches;
+          if (reducedMotion.matches) bar.classList.remove('is-warning');
+          schedule();
+        }
+
+        reducedMotion.addEventListener('change', applyMotionPreference);
+        applyMotionPreference();
+      })();
+    </script>
+  <link rel="preload" as="script" href="/assets/marituba-v2/produto.js?v=carregamento-4" />
+  <script defer src="/assets/marituba-v2/produto.js?v=carregamento-4"></script>
 </body>
 </html>
