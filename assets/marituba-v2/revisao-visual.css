@@ -920,3 +920,40 @@
     padding-block: 7px;
   }
 }
+
+/* Ajustes exclusivos para mobile: manter o hero com composição estável e centralizada. */
+@media (max-width: 560px) {
+  .hero .hero-flow {
+    width: 100%;
+    min-width: 0;
+    align-items: center;
+  }
+  .hero .hero-pill {
+    max-width: 100%;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .hero h1 {
+    width: min(100%, 360px);
+    margin-inline: auto;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .hero .hero-media {
+    width: 100%;
+    max-width: 560px;
+    margin-inline: auto;
+  }
+  .hero .hero-sub {
+    width: 100%;
+    max-width: 560px;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .hero .hero-cta,
+  .hero .hero-revision-note {
+    width: 100%;
+    max-width: 560px;
+    margin-inline: auto;
+  }
+}
