@@ -801,8 +801,15 @@
   .hero-flow { gap: clamp(8px, 2.2vw, 12px); }
   .hero-pill { padding: clamp(5px, 1.4vw, 8px) 12px; }
   .hero h1 {
-    font-size: clamp(1.5625rem, 7.4vw, 2rem);
+    width: 100%;
+    max-width: 360px;
+    margin-inline: auto;
+    text-align: center;
+    font-family: Poppins, Arial, sans-serif;
+    font-size: clamp(1.75rem, 7.4vw, 2rem);
+    font-weight: 800;
     line-height: 1.12;
+    letter-spacing: -0.025em;
   }
   .hero-media {
     height: clamp(150px, 60vw, 252px);
