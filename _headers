@@ -1,3 +1,6 @@
+/*
+  Strict-Transport-Security: max-age=31536000
+
 /
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -14,3 +17,6 @@
 /assets/marituba-v2/produto-*.woff2
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
+
+/assets/marituba-v2/produto.js
+  Cache-Control: public, max-age=0, must-revalidate
