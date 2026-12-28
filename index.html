@@ -115,10 +115,10 @@ fbq('track', 'PageView');
         function isProductBundleError(event) {
           const target = event.target;
           if (target && target !== window && target.tagName === 'SCRIPT') {
-            return /\/assets\/marituba-v2\/produto\.js(?:\\?|$)/.test(target.src || '');
+            return String(target.src || '').includes('/assets/marituba-v2/produto.js');
           }
           return target === window &&
-            /\/assets\/marituba-v2\/produto\.js(?:\\?|$)/.test(event.filename || '');
+            String(event.filename || '').includes('/assets/marituba-v2/produto.js');
         }
 
         window.addEventListener('error', (event) => {
