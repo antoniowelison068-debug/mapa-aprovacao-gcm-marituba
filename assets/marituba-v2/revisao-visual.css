@@ -120,7 +120,7 @@
   content: '+';
 }
 .faq .faq-list details[open] summary::after { content: '−'; }
-@media (max-width: 600px) {
+@media (max-width: 600px), (min-width: 761px) {
   .receive .receive-media { padding: 4px 5px 0; }
   .receive .receive-card { padding-top: 11px; }
   .access-steps .steps-grid { gap: 0; }
@@ -132,7 +132,7 @@
   }
   .access-steps .steps-grid article:last-child { border-bottom: 0; }
 }
-@media (max-width: 420px) {
+@media (max-width: 420px), (min-width: 761px) {
   .mid-pitch .mid-pitch-grid { grid-template-columns: minmax(0, 1fr); }
   .mid-pitch .mid-pitch-media { height: clamp(205px, 66vw, 270px); }
 }
@@ -289,7 +289,7 @@
   max-width: 340px;
   white-space: normal;
 }
-@media (max-width: 620px) {
+@media (max-width: 620px), (min-width: 761px) {
   .mechanism .map-feature-grid { grid-template-columns: 1fr; }
 }
 
@@ -373,7 +373,7 @@
 .offer .price { text-align: center; }
 .offer .price > span { display: block; color: #526482; font-size: .875rem; }
 
-@media (max-width: 760px) {
+@media (max-width: 760px), (min-width: 761px) {
   .bonuses .bonus-grid { grid-template-columns: minmax(0, 1fr); max-width: 470px; }
 }
 
@@ -621,7 +621,7 @@
 
 #previas .gallery-card,
 #disciplinas .subject-cover { flex-basis: 306px; }
-@media (max-width: 560px) {
+@media (max-width: 560px), (min-width: 761px) {
   /* Keep the hero title centered and constrained from first paint in mobile browsers. */
   .hero h1 {
     width: 100%;
@@ -748,7 +748,7 @@
 #pra-voce .pain-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #pra-voce .pain-chip { font-size: clamp(.875rem, 2.4vw, 1rem); line-height: 1.4; }
 
-@media (max-width: 560px) {
+@media (max-width: 560px), (min-width: 761px) {
   #pra-voce .pain-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 8px;
@@ -791,7 +791,7 @@
 .hero-revision-portraits > span:nth-child(2) { background-position-x: 50%; }
 .hero-revision-portraits > span:nth-child(3) { background-position-x: 100%; }
 
-@media (max-width: 560px) {
+@media (max-width: 560px), (min-width: 761px) {
   /* Use viewport width instead of viewport height for the hero sizing.
      In-app browsers can change their visible height as browser chrome opens
      or closes; height-based sizing made the hero reflow during navigation. */
@@ -914,7 +914,7 @@
   align-self: center;
   overflow-wrap: anywhere;
 }
-@media (max-width: 480px) {
+@media (max-width: 480px), (min-width: 761px) {
   .exam-date {
     min-height: 52px;
     padding-block: 7px;
@@ -922,7 +922,7 @@
 }
 
 /* Ajustes exclusivos para mobile: manter o hero com composição estável e centralizada. */
-@media (max-width: 560px) {
+@media (max-width: 560px), (min-width: 761px) {
   .hero .hero-flow {
     width: 100%;
     min-width: 0;
@@ -955,5 +955,45 @@
     width: 100%;
     max-width: 560px;
     margin-inline: auto;
+  }
+}
+
+
+/* Desktop: mostrar a mesma composição mobile em uma coluna centralizada. */
+@media (min-width: 761px) {
+  html {
+    background: #e9edf2;
+  }
+  body {
+    width: min(100%, 390px);
+    max-width: 390px;
+    margin-inline: auto;
+    overflow-x: hidden;
+    box-shadow: 0 0 36px rgba(16, 36, 64, .14);
+  }
+  .exam-date,
+  main,
+  #root {
+    width: 100%;
+    max-width: 100%;
+  }
+  .gallery-rail {
+    width: calc(100% - 4px) !important;
+  }
+  .gallery-rail .rail {
+    padding-inline: 30px !important;
+  }
+  .gallery-card {
+    flex-basis: 76% !important;
+  }
+  #previas .gallery-card,
+  #disciplinas .subject-cover {
+    flex-basis: 82% !important;
+  }
+  .usage-photo {
+    flex-basis: 76% !important;
+  }
+  .delivery-examples .study-card {
+    flex-basis: min(85%, 348px) !important;
   }
 }
