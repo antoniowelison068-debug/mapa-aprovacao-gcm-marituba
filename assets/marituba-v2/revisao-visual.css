@@ -622,6 +622,13 @@
 #previas .gallery-card,
 #disciplinas .subject-cover { flex-basis: 306px; }
 @media (max-width: 560px) {
+  /* Keep the hero title centered and constrained from first paint in mobile browsers. */
+  .hero h1 {
+    width: 100%;
+    margin-inline: auto;
+    text-align: center;
+  }
+
   #previas .gallery-card,
   #disciplinas .subject-cover { flex-basis: 82vw; }
 }
