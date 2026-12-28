@@ -81,12 +81,42 @@ fbq('track', 'PageView');
       (() => {
         const pageContent = document.getElementById('page-content');
         const initialContent = document.getElementById('initial-content');
+        // Só remove o HTML de reserva depois que a renderização principal estiver completa.
+        // Isso evita apagar a página estática se o React montar apenas parte do conteúdo.
+        function pageIsReady() {
+          return Boolean(
+            pageContent.querySelector('#previas') &&
+            pageContent.querySelector('#bonus') &&
+            pageContent.querySelector('#garantia') &&
+            pageContent.querySelector('.closing') &&
+            document.querySelector('footer')
+          );
+        }
+
+        function restoreStaticFallback() {
+          if (pageIsReady()) return;
+          pageContent.replaceChildren();
+          initialContent.style.display = 'block';
+        }
+
         const initialContentObserver = new MutationObserver(() => {
-          if (!pageContent.firstElementChild) return;
+          if (!pageIsReady()) return;
           initialContent.remove();
           initialContentObserver.disconnect();
         });
-        initialContentObserver.observe(pageContent, { childList: true });
+        initialContentObserver.observe(pageContent, { childList: true, subtree: true });
+
+        // Se o bundle falhar, demorar demais ou quebrar antes de terminar,
+        // mantém a versão HTML original visível em vez de deixar uma tela vazia.
+        window.addEventListener('error', (event) => {
+          if (!pageIsReady()) restoreStaticFallback();
+        }, true);
+        window.addEventListener('unhandledrejection', () => {
+          if (!pageIsReady()) restoreStaticFallback();
+        });
+        window.setTimeout(() => {
+          if (!pageIsReady()) restoreStaticFallback();
+        }, 12000);
 
         const bar = document.querySelector('.exam-date');
         const warning = bar.querySelector('.exam-date-warning');
