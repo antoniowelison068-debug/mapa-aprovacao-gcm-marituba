@@ -153,7 +153,8 @@ fbq('track', 'PageView');
 
         const initialContentObserver = new MutationObserver(() => {
           if (!pageIsReady()) return;
-          initialContent.remove();
+          pageContent.querySelector('#initial-content')?.remove();
+          initialContentTemplate.remove();
           initialContentObserver.disconnect();
         });
         initialContentObserver.observe(pageContent, { childList: true, subtree: true });
