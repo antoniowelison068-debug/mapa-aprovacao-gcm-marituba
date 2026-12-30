@@ -486,7 +486,7 @@ function OfferSection() {
                 A.jsxs('p', {className: 'offer-price-reference', children: [
                   'De ', A.jsx('s', {children: O.referencePrice}), ' por:'
                 ]}),
-                A.jsx('strong', {className: 'offer-price-total', children: O.price}),
+                A.jsx('strong', {className: 'offer-price-total', style: {color: '#90EE90'}, children: O.price}),
                 A.jsx('span', {className: 'offer-price-condition', children: 'à vista, ou em até 6x de R$ 5,79'})
               ]
             }),
