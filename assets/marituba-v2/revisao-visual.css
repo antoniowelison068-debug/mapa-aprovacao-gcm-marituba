@@ -1017,3 +1017,8 @@
     flex-basis: min(85%, 348px) !important;
   }
 }
+
+
+/* Prints do carrossel de conversas: um pouco menores e mais equilibrados. */
+.delivery-examples .study-card { flex-basis: min(76vw, 312px); }
+.delivery-examples .study-card img { border-radius: 12px; }
