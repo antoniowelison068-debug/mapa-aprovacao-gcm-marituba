@@ -199,9 +199,21 @@ fbq('track', 'PageView');
           if (!pageIsReady()) restoreStaticFallback();
         }, 12000);
 
-        // Alterna suavemente dois avisos curtos na barra azul superior.\n        const noticeMessages = [
+        // Alterna suavemente dois avisos curtos na barra azul superior.\n        const examDate = new Date(Date.UTC(2027, 1, 14));
+        function daysUntilExam() {
+          const today = new Date();
+          const todayUTC = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
+          return Math.max(0, Math.ceil((examDate.getTime() - todayUTC) / 86400000));
+        }
+        const countdownNotice = () => {
+          const days = daysUntilExam();
+          if (days === 0) return "A prova da GCM de Marituba é hoje!";
+          return `Faltam ${days} dias para a prova da GCM de Marituba!`;
+        };
+        const noticeMessages = [
           { icon: "📚", text: "Tenha em mãos o material certo para se preparar." },
-          { icon: "🎯", text: "Chegue mais confiante no dia 14/02/2027." }
+          { icon: "🎯", text: "Chegue mais confiante no dia 14/02/2027." },
+          { icon: "⏳", getText: countdownNotice }
         ];
         let noticeIndex = 0;
         window.setInterval(() => {
@@ -210,7 +222,7 @@ fbq('track', 'PageView');
           const message = document.querySelector(".exam-date-message");
           if (!message) return;
           message.classList.add("is-changing");
-          message.innerHTML = `<span class="exam-date-icon" aria-hidden="true">${notice.icon}</span><span class="exam-date-text">${notice.text}</span><span class="exam-date-icon" aria-hidden="true">${notice.icon}</span>`;
+          message.innerHTML = `<span class="exam-date-icon" aria-hidden="true">${notice.icon}</span><span class="exam-date-text">${notice.getText ? notice.getText() : notice.text}</span><span class="exam-date-icon" aria-hidden="true">${notice.icon}</span>`;
           window.setTimeout(() => message.classList.remove("is-changing"), 500);
         }, 4200);
 
