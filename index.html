@@ -103,9 +103,8 @@ fbq('track', 'PageView');
     <noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1385571756850482&amp;ev=PageView&amp;noscript=1"></noscript>
     <div class="exam-date">
       <div class="exam-date-message">
-        Prova objetiva prevista para <a href="https://cetapnet.selecao.net.br/informacoes/168/" target="_blank" rel="noopener noreferrer"><time datetime="2027-02-14">14/02/2027</time></a>
+        🎯 Vai fazer a prova da Guarda de Marituba no dia 14/02/2027? Este material foi feito para você!
       </div>
-      <div class="exam-date-warning" hidden>Não deixa o sonho da farda pra última hora.</div>
     </div>
     <main>
       <section class="hero">
@@ -195,30 +194,8 @@ fbq('track', 'PageView');
           if (!pageIsReady()) restoreStaticFallback();
         }, 12000);
 
-        const bar = document.querySelector('.exam-date');
-        const warning = bar.querySelector('.exam-date-warning');
-        const dateLink = bar.querySelector('a');
-        const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-        let timer;
+        // A barra azul exibe apenas um aviso fixo, sem alternância.
 
-        function schedule() {
-          clearInterval(timer);
-          if (reducedMotion.matches) return;
-          timer = setInterval(() => {
-            if (!document.hidden && document.activeElement !== dateLink) {
-              bar.classList.toggle('is-warning');
-            }
-          }, 3000);
-        }
-
-        function applyMotionPreference() {
-          warning.hidden = reducedMotion.matches;
-          if (reducedMotion.matches) bar.classList.remove('is-warning');
-          schedule();
-        }
-
-        reducedMotion.addEventListener('change', applyMotionPreference);
-        applyMotionPreference();
       })();
     </script>
   <link rel="preload" as="script" href="/assets/marituba-v2/produto.js?v=915c8d3df92b2905" />
