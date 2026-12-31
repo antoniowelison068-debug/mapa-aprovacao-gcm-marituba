@@ -379,6 +379,7 @@
   background: #f2f8f0;
 }
 .plan-bonus-list li {
+  font-weight: 400;
   display: grid;
   grid-template-columns: 18px minmax(0, 1fr) auto;
   align-items: center;
