@@ -256,16 +256,35 @@
   width: 54px;
   height: 54px;
   margin: 0 auto 14px;
-  border: 1px solid #c9e0cf;
+  border: 1px solid #b9d9f4;
   border-radius: 15px;
-  color: #145934;
-  background: linear-gradient(155deg, #f1f8ee, #e2efe4);
+  color: #1762a5;
+  background: linear-gradient(155deg, #eef7ff, #dceeff);
   box-shadow: inset 0 1px 0 #fff, 0 3px 8px #12432c0d;
 }
+/* Blocos ilustrados: verde, associado a organização e aprendizagem. */
+.map-feature-grid article:nth-child(1) .mechanism-icon {
+  color: #145934;
+  background: linear-gradient(155deg, #f1f8ee, #e2efe4);
+  border-color: #c9e0cf;
+}
+/* Conceito-chave: azul, alinhado à identidade visual da página. */
+.map-feature-grid article:nth-child(2) .mechanism-icon {
+  color: #1762a5;
+  background: linear-gradient(155deg, #eef7ff, #dceeff);
+  border-color: #b9d9f4;
+}
+/* Pegadinha de prova: vermelho para chamar atenção ao alerta. */
 .map-feature-grid article:nth-child(3) .mechanism-icon {
-  color: #85510e;
-  background: linear-gradient(155deg, #fff8df, #f7e7ba);
-  border-color: #ebd79e;
+  color: #b42318;
+  background: linear-gradient(155deg, #fff1f0, #ffddda);
+  border-color: #f2b8b3;
+}
+/* Questão comentada e resumo: roxo, para revisão e fixação. */
+.map-feature-grid article:nth-child(4) .mechanism-icon {
+  color: #6941a5;
+  background: linear-gradient(155deg, #f6f0ff, #e8ddff);
+  border-color: #d2c0f2;
 }
 .mechanism .map-feature-grid h3 {
   margin-bottom: 7px;
