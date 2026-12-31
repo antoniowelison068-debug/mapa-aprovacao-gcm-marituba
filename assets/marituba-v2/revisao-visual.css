@@ -1022,3 +1022,11 @@
 /* Prints do carrossel de conversas: um pouco menores e mais equilibrados. */
 .delivery-examples .study-card { flex-basis: min(76vw, 312px); }
 .delivery-examples .study-card img { border-radius: 12px; }
+
+/* Carrosséis de páginas e capas: reduzir levemente os cartões, sem alterar o conteúdo. */
+#previas .gallery-card,
+#disciplinas .subject-cover { flex-basis: 275px; }
+@media (max-width: 760px) {
+  #previas .gallery-card,
+  #disciplinas .subject-cover { flex-basis: 74% !important; }
+}
