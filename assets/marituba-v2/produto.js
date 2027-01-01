@@ -135,7 +135,7 @@ function Je({items = k.gallery, usage = false, covers = false}) {
           now < waitUntil.current || rail.matches(':focus-visible') ||
           (mouseHover.matches && rail.matches(':hover'))) return;
       if (rail.scrollLeft !== lastScroll) position = rail.scrollLeft;
-      const autoplaySpeed = covers ? -.052 : usage ? .057 : .052;
+      const autoplaySpeed = covers ? -.052 : usage ? .085 : .052;
       position = cycle + ((position - cycle + elapsed * autoplaySpeed) % cycle + cycle) % cycle;
       rail.scrollLeft = position;
       lastScroll = rail.scrollLeft;
@@ -604,7 +604,7 @@ A.jsx('section', {className: 'section pain', id: 'pra-voce',
     )})
   ]})
 }),
-(0,A.jsx)(`section`,{className:`section study`,id:`dia-a-dia`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[(0,A.jsx)(Ge,{lead:`No ônibus, na pausa ou em casa. Revise no celular, no tablet, no notebook ou no papel.`,children:`Veja como usar os mapas no dia a dia`}),A.jsxs('div', {
+(0,A.jsx)(`section`,{className:`section study`,id:`dia-a-dia`,children:(0,A.jsxs)(`div`,{className:`content content--1180 section-flow`,children:[A.jsxs('header',{className:'section-title study-title',children:[A.jsx('p',{className:'study-eyebrow',children:'NO SEU RITMO, NO SEU DIA'}),A.jsx('h2',{children:'O estudo cabe na sua rotina.'}),A.jsx('p',{children:'Leve seus mapas para os momentos que fazem parte do seu dia: no caminho, no intervalo do trabalho, em casa ou onde você encontrar alguns minutos para revisar.'})]}),A.jsxs('div', {
   className: 'study-gallery',
   children: [
     A.jsx(Je, {usage: true, items: k.scenes}),
